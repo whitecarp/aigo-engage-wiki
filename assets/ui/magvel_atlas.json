@@ -1,0 +1,4 @@
+{
+  "terrain": "magvel_atlas_terrain.png",
+  "_note": "Optional painted terrain-only Magvel atlas for src/ui/worldMap.js (IMAGE_REQUESTS.md Batch 6). Set \"terrain\" to the delivered file name inside assets/ui/ (e.g. \"magvel_atlas_terrain.png\") to use it; null keeps the procedural pixel chart."
+}

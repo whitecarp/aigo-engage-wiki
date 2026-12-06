@@ -1,0 +1,4344 @@
+{
+  "gemini": {
+    "stand": {
+      "w": 284,
+      "h": 336,
+      "anchorX": 89,
+      "footY": 327
+    },
+    "windup": {
+      "w": 275,
+      "h": 297,
+      "anchorX": 174,
+      "footY": 288
+    },
+    "attack": {
+      "w": 402,
+      "h": 323,
+      "anchorX": 123,
+      "footY": 314
+    },
+    "hurt": {
+      "w": 244,
+      "h": 329,
+      "anchorX": 113,
+      "footY": 320
+    }
+  },
+  "gemini_engage": {
+    "stand": {
+      "w": 294,
+      "h": 336,
+      "anchorX": 101,
+      "footY": 327
+    },
+    "windup": {
+      "w": 299,
+      "h": 301,
+      "anchorX": 175,
+      "footY": 292
+    },
+    "attack": {
+      "w": 412,
+      "h": 323,
+      "anchorX": 131,
+      "footY": 314
+    },
+    "hurt": {
+      "w": 254,
+      "h": 329,
+      "anchorX": 124,
+      "footY": 320
+    }
+  },
+  "claude": {
+    "stand": {
+      "w": 198,
+      "h": 336,
+      "anchorX": 93,
+      "footY": 327
+    },
+    "windup": {
+      "w": 274,
+      "h": 333,
+      "anchorX": 139,
+      "footY": 324
+    },
+    "attack": {
+      "w": 271,
+      "h": 317,
+      "anchorX": 117,
+      "footY": 308
+    },
+    "hurt": {
+      "w": 247,
+      "h": 310,
+      "anchorX": 133,
+      "footY": 301
+    }
+  },
+  "claude_engage": {
+    "stand": {
+      "w": 218,
+      "h": 336,
+      "anchorX": 109,
+      "footY": 327
+    },
+    "windup": {
+      "w": 319,
+      "h": 360,
+      "anchorX": 158,
+      "footY": 351
+    },
+    "attack": {
+      "w": 286,
+      "h": 327,
+      "anchorX": 110,
+      "footY": 318
+    },
+    "hurt": {
+      "w": 264,
+      "h": 327,
+      "anchorX": 144,
+      "footY": 318
+    }
+  },
+  "mistral": {
+    "stand": {
+      "w": 361,
+      "h": 376,
+      "anchorX": 182,
+      "footY": 367
+    },
+    "windup": {
+      "w": 343,
+      "h": 381,
+      "anchorX": 194,
+      "footY": 372
+    },
+    "attack": {
+      "w": 402,
+      "h": 339,
+      "anchorX": 207,
+      "footY": 330
+    },
+    "hurt": {
+      "w": 347,
+      "h": 351,
+      "anchorX": 185,
+      "footY": 342
+    }
+  },
+  "mistral_engage": {
+    "stand": {
+      "w": 362,
+      "h": 376,
+      "anchorX": 182,
+      "footY": 367
+    },
+    "windup": {
+      "w": 343,
+      "h": 382,
+      "anchorX": 192,
+      "footY": 373
+    },
+    "attack": {
+      "w": 402,
+      "h": 340,
+      "anchorX": 206,
+      "footY": 331
+    },
+    "hurt": {
+      "w": 348,
+      "h": 354,
+      "anchorX": 185,
+      "footY": 345
+    }
+  },
+  "grok": {
+    "stand": {
+      "w": 278,
+      "h": 336,
+      "anchorX": 136,
+      "footY": 327
+    },
+    "windup": {
+      "w": 297,
+      "h": 328,
+      "anchorX": 134,
+      "footY": 319
+    },
+    "attack": {
+      "w": 330,
+      "h": 291,
+      "anchorX": 132,
+      "footY": 282
+    },
+    "hurt": {
+      "w": 312,
+      "h": 312,
+      "anchorX": 156,
+      "footY": 303
+    }
+  },
+  "grok_engage": {
+    "stand": {
+      "w": 267,
+      "h": 336,
+      "anchorX": 125,
+      "footY": 327
+    },
+    "windup": {
+      "w": 296,
+      "h": 328,
+      "anchorX": 137,
+      "footY": 319
+    },
+    "attack": {
+      "w": 329,
+      "h": 301,
+      "anchorX": 118,
+      "footY": 292
+    },
+    "hurt": {
+      "w": 312,
+      "h": 311,
+      "anchorX": 154,
+      "footY": 302
+    }
+  },
+  "llama": {
+    "stand": {
+      "w": 236,
+      "h": 336,
+      "anchorX": 101,
+      "footY": 327
+    },
+    "windup": {
+      "w": 291,
+      "h": 337,
+      "anchorX": 131,
+      "footY": 328
+    },
+    "attack": {
+      "w": 275,
+      "h": 340,
+      "anchorX": 128,
+      "footY": 331
+    },
+    "hurt": {
+      "w": 285,
+      "h": 319,
+      "anchorX": 137,
+      "footY": 310
+    }
+  },
+  "llama_engage": {
+    "stand": {
+      "w": 258,
+      "h": 336,
+      "anchorX": 112,
+      "footY": 327
+    },
+    "windup": {
+      "w": 303,
+      "h": 337,
+      "anchorX": 132,
+      "footY": 328
+    },
+    "attack": {
+      "w": 308,
+      "h": 335,
+      "anchorX": 146,
+      "footY": 326
+    },
+    "hurt": {
+      "w": 294,
+      "h": 336,
+      "anchorX": 124,
+      "footY": 327
+    }
+  },
+  "deepseek": {
+    "stand": {
+      "w": 256,
+      "h": 366,
+      "anchorX": 127,
+      "footY": 357
+    },
+    "windup": {
+      "w": 296,
+      "h": 382,
+      "anchorX": 136,
+      "footY": 373
+    },
+    "attack": {
+      "w": 315,
+      "h": 350,
+      "anchorX": 135,
+      "footY": 341
+    },
+    "hurt": {
+      "w": 252,
+      "h": 349,
+      "anchorX": 126,
+      "footY": 340
+    }
+  },
+  "qwen": {
+    "stand": {
+      "w": 203,
+      "h": 336,
+      "anchorX": 83,
+      "footY": 327
+    },
+    "windup": {
+      "w": 288,
+      "h": 288,
+      "anchorX": 135,
+      "footY": 279
+    },
+    "attack": {
+      "w": 372,
+      "h": 303,
+      "anchorX": 133,
+      "footY": 294
+    },
+    "hurt": {
+      "w": 270,
+      "h": 328,
+      "anchorX": 100,
+      "footY": 319
+    }
+  },
+  "fable_guard": {
+    "stand": {
+      "w": 314,
+      "h": 366,
+      "anchorX": 165,
+      "footY": 357
+    },
+    "windup": {
+      "w": 369,
+      "h": 399,
+      "anchorX": 195,
+      "footY": 390
+    },
+    "attack": {
+      "w": 422,
+      "h": 352,
+      "anchorX": 177,
+      "footY": 343
+    },
+    "hurt": {
+      "w": 336,
+      "h": 351,
+      "anchorX": 165,
+      "footY": 342
+    }
+  },
+  "bandit": {
+    "stand": {
+      "w": 307,
+      "h": 336,
+      "anchorX": 135,
+      "footY": 327
+    },
+    "windup": {
+      "w": 271,
+      "h": 333,
+      "anchorX": 160,
+      "footY": 324
+    },
+    "attack": {
+      "w": 360,
+      "h": 316,
+      "anchorX": 151,
+      "footY": 307
+    },
+    "hurt": {
+      "w": 300,
+      "h": 315,
+      "anchorX": 139,
+      "footY": 306
+    }
+  },
+  "bandit_archer": {
+    "stand": {
+      "w": 309,
+      "h": 336,
+      "anchorX": 139,
+      "footY": 327
+    },
+    "windup": {
+      "w": 316,
+      "h": 333,
+      "anchorX": 149,
+      "footY": 324
+    },
+    "attack": {
+      "w": 341,
+      "h": 342,
+      "anchorX": 164,
+      "footY": 333
+    },
+    "hurt": {
+      "w": 311,
+      "h": 341,
+      "anchorX": 159,
+      "footY": 332
+    }
+  },
+  "crawler": {
+    "stand": {
+      "w": 233,
+      "h": 336,
+      "anchorX": 107,
+      "footY": 327
+    },
+    "windup": {
+      "w": 274,
+      "h": 328,
+      "anchorX": 119,
+      "footY": 319
+    },
+    "attack": {
+      "w": 343,
+      "h": 323,
+      "anchorX": 131,
+      "footY": 314
+    },
+    "hurt": {
+      "w": 258,
+      "h": 324,
+      "anchorX": 117,
+      "footY": 315
+    }
+  },
+  "crawler_cavalier": {
+    "stand": {
+      "w": 301,
+      "h": 376,
+      "anchorX": 141,
+      "footY": 367
+    },
+    "windup": {
+      "w": 338,
+      "h": 365,
+      "anchorX": 156,
+      "footY": 356
+    },
+    "attack": {
+      "w": 422,
+      "h": 342,
+      "anchorX": 196,
+      "footY": 333
+    },
+    "hurt": {
+      "w": 316,
+      "h": 363,
+      "anchorX": 159,
+      "footY": 354
+    }
+  },
+  "crawler_mage": {
+    "stand": {
+      "w": 216,
+      "h": 336,
+      "anchorX": 99,
+      "footY": 327
+    },
+    "windup": {
+      "w": 260,
+      "h": 321,
+      "anchorX": 125,
+      "footY": 312
+    },
+    "attack": {
+      "w": 270,
+      "h": 331,
+      "anchorX": 118,
+      "footY": 322
+    },
+    "hurt": {
+      "w": 224,
+      "h": 328,
+      "anchorX": 113,
+      "footY": 319
+    }
+  },
+  "star_lord_master": {
+    "stand": {
+      "w": 269,
+      "h": 344,
+      "anchorX": 118,
+      "footY": 335
+    },
+    "windup": {
+      "w": 354,
+      "h": 306,
+      "anchorX": 174,
+      "footY": 297
+    },
+    "attack": {
+      "w": 437,
+      "h": 334,
+      "anchorX": 135,
+      "footY": 325
+    },
+    "hurt": {
+      "w": 264,
+      "h": 341,
+      "anchorX": 112,
+      "footY": 332
+    }
+  },
+  "astral_blade_duelist": {
+    "stand": {
+      "w": 300,
+      "h": 344,
+      "anchorX": 112,
+      "footY": 335
+    },
+    "windup": {
+      "w": 264,
+      "h": 311,
+      "anchorX": 151,
+      "footY": 302
+    },
+    "attack": {
+      "w": 428,
+      "h": 339,
+      "anchorX": 134,
+      "footY": 330
+    },
+    "hurt": {
+      "w": 236,
+      "h": 339,
+      "anchorX": 102,
+      "footY": 330
+    }
+  },
+  "sunflower_bishop": {
+    "stand": {
+      "w": 244,
+      "h": 352,
+      "anchorX": 88,
+      "footY": 343
+    },
+    "windup": {
+      "w": 315,
+      "h": 349,
+      "anchorX": 157,
+      "footY": 340
+    },
+    "attack": {
+      "w": 348,
+      "h": 361,
+      "anchorX": 154,
+      "footY": 352
+    },
+    "hurt": {
+      "w": 278,
+      "h": 343,
+      "anchorX": 126,
+      "footY": 334
+    }
+  },
+  "sun_war_monk": {
+    "stand": {
+      "w": 228,
+      "h": 338,
+      "anchorX": 106,
+      "footY": 329
+    },
+    "windup": {
+      "w": 249,
+      "h": 326,
+      "anchorX": 139,
+      "footY": 317
+    },
+    "attack": {
+      "w": 329,
+      "h": 332,
+      "anchorX": 145,
+      "footY": 323
+    },
+    "hurt": {
+      "w": 266,
+      "h": 330,
+      "anchorX": 149,
+      "footY": 321
+    }
+  },
+  "falco_croissant_knight": {
+    "stand": {
+      "w": 350,
+      "h": 381,
+      "anchorX": 184,
+      "footY": 372
+    },
+    "windup": {
+      "w": 369,
+      "h": 383,
+      "anchorX": 189,
+      "footY": 374
+    },
+    "attack": {
+      "w": 403,
+      "h": 339,
+      "anchorX": 206,
+      "footY": 330
+    },
+    "hurt": {
+      "w": 365,
+      "h": 350,
+      "anchorX": 180,
+      "footY": 341
+    }
+  },
+  "baguette_wyvern_knight": {
+    "stand": {
+      "w": 343,
+      "h": 381,
+      "anchorX": 181,
+      "footY": 372
+    },
+    "windup": {
+      "w": 361,
+      "h": 384,
+      "anchorX": 198,
+      "footY": 375
+    },
+    "attack": {
+      "w": 393,
+      "h": 312,
+      "anchorX": 201,
+      "footY": 303
+    },
+    "hurt": {
+      "w": 361,
+      "h": 340,
+      "anchorX": 194,
+      "footY": 331
+    }
+  },
+  "grok_general": {
+    "stand": {
+      "w": 310,
+      "h": 376,
+      "anchorX": 162,
+      "footY": 367
+    },
+    "windup": {
+      "w": 356,
+      "h": 309,
+      "anchorX": 202,
+      "footY": 300
+    },
+    "attack": {
+      "w": 412,
+      "h": 329,
+      "anchorX": 198,
+      "footY": 320
+    },
+    "hurt": {
+      "w": 332,
+      "h": 331,
+      "anchorX": 180,
+      "footY": 322
+    }
+  },
+  "grok_berserker": {
+    "stand": {
+      "w": 316,
+      "h": 352,
+      "anchorX": 157,
+      "footY": 343
+    },
+    "windup": {
+      "w": 288,
+      "h": 352,
+      "anchorX": 171,
+      "footY": 343
+    },
+    "attack": {
+      "w": 344,
+      "h": 358,
+      "anchorX": 153,
+      "footY": 349
+    },
+    "hurt": {
+      "w": 338,
+      "h": 336,
+      "anchorX": 160,
+      "footY": 327
+    }
+  },
+  "llama_sniper": {
+    "stand": {
+      "w": 213,
+      "h": 341,
+      "anchorX": 102,
+      "footY": 332
+    },
+    "windup": {
+      "w": 295,
+      "h": 344,
+      "anchorX": 135,
+      "footY": 334
+    },
+    "attack": {
+      "w": 297,
+      "h": 344,
+      "anchorX": 148,
+      "footY": 335
+    },
+    "hurt": {
+      "w": 293,
+      "h": 324,
+      "anchorX": 140,
+      "footY": 315
+    }
+  },
+  "llama_ranger": {
+    "stand": {
+      "w": 272,
+      "h": 378,
+      "anchorX": 141,
+      "footY": 369
+    },
+    "windup": {
+      "w": 308,
+      "h": 368,
+      "anchorX": 157,
+      "footY": 359
+    },
+    "attack": {
+      "w": 350,
+      "h": 369,
+      "anchorX": 199,
+      "footY": 360
+    },
+    "hurt": {
+      "w": 336,
+      "h": 369,
+      "anchorX": 184,
+      "footY": 360
+    }
+  },
+  "abyss_conductor": {
+    "stand": {
+      "w": 326,
+      "h": 360,
+      "anchorX": 125,
+      "footY": 351
+    },
+    "windup": {
+      "w": 304,
+      "h": 329,
+      "anchorX": 182,
+      "footY": 320
+    },
+    "attack": {
+      "w": 442,
+      "h": 351,
+      "anchorX": 135,
+      "footY": 342
+    },
+    "hurt": {
+      "w": 273,
+      "h": 356,
+      "anchorX": 116,
+      "footY": 347
+    }
+  },
+  "r1_reasoner_sage": {
+    "stand": {
+      "w": 278,
+      "h": 360,
+      "anchorX": 123,
+      "footY": 351
+    },
+    "windup": {
+      "w": 334,
+      "h": 360,
+      "anchorX": 173,
+      "footY": 351
+    },
+    "attack": {
+      "w": 314,
+      "h": 348,
+      "anchorX": 151,
+      "footY": 339
+    },
+    "hurt": {
+      "w": 293,
+      "h": 346,
+      "anchorX": 122,
+      "footY": 337
+    }
+  },
+  "doubao": {
+    "stand": {
+      "w": 248,
+      "h": 338,
+      "anchorX": 128,
+      "footY": 329
+    },
+    "windup": {
+      "w": 288,
+      "h": 318,
+      "anchorX": 181,
+      "footY": 309
+    },
+    "attack": {
+      "w": 363,
+      "h": 323,
+      "anchorX": 139,
+      "footY": 313
+    },
+    "hurt": {
+      "w": 305,
+      "h": 318,
+      "anchorX": 165,
+      "footY": 309
+    }
+  },
+  "doubao_engage": {
+    "stand": {
+      "w": 225,
+      "h": 338,
+      "anchorX": 104,
+      "footY": 329
+    },
+    "windup": {
+      "w": 267,
+      "h": 350,
+      "anchorX": 130,
+      "footY": 341
+    },
+    "attack": {
+      "w": 320,
+      "h": 330,
+      "anchorX": 122,
+      "footY": 321
+    },
+    "hurt": {
+      "w": 251,
+      "h": 334,
+      "anchorX": 135,
+      "footY": 325
+    }
+  },
+  "kimi": {
+    "stand": {
+      "w": 205,
+      "h": 338,
+      "anchorX": 108,
+      "footY": 329
+    },
+    "windup": {
+      "w": 240,
+      "h": 336,
+      "anchorX": 139,
+      "footY": 327
+    },
+    "attack": {
+      "w": 326,
+      "h": 324,
+      "anchorX": 125,
+      "footY": 315
+    },
+    "hurt": {
+      "w": 253,
+      "h": 326,
+      "anchorX": 119,
+      "footY": 317
+    }
+  },
+  "gpt": {
+    "stand": {
+      "w": 241,
+      "h": 352,
+      "anchorX": 128,
+      "footY": 343
+    },
+    "windup": {
+      "w": 336,
+      "h": 348,
+      "anchorX": 182,
+      "footY": 339
+    },
+    "attack": {
+      "w": 373,
+      "h": 353,
+      "anchorX": 164,
+      "footY": 344
+    },
+    "hurt": {
+      "w": 251,
+      "h": 354,
+      "anchorX": 141,
+      "footY": 345
+    }
+  },
+  "gpt_nox": {
+    "stand": {
+      "w": 239,
+      "h": 352,
+      "anchorX": 127,
+      "footY": 343
+    },
+    "windup": {
+      "w": 364,
+      "h": 349,
+      "anchorX": 190,
+      "footY": 340
+    },
+    "attack": {
+      "w": 372,
+      "h": 351,
+      "anchorX": 163,
+      "footY": 342
+    },
+    "hurt": {
+      "w": 246,
+      "h": 355,
+      "anchorX": 141,
+      "footY": 346
+    }
+  },
+  "minimax": {
+    "stand": {
+      "w": 216,
+      "h": 340,
+      "anchorX": 88,
+      "footY": 331
+    },
+    "windup": {
+      "w": 248,
+      "h": 338,
+      "anchorX": 122,
+      "footY": 329
+    },
+    "attack": {
+      "w": 300,
+      "h": 323,
+      "anchorX": 136,
+      "footY": 314
+    },
+    "hurt": {
+      "w": 175,
+      "h": 321,
+      "anchorX": 94,
+      "footY": 311
+    }
+  },
+  "updream": {
+    "stand": {
+      "w": 262,
+      "h": 366,
+      "anchorX": 146,
+      "footY": 357
+    },
+    "windup": {
+      "w": 321,
+      "h": 367,
+      "anchorX": 149,
+      "footY": 358
+    },
+    "attack": {
+      "w": 331,
+      "h": 362,
+      "anchorX": 156,
+      "footY": 353
+    },
+    "hurt": {
+      "w": 278,
+      "h": 365,
+      "anchorX": 148,
+      "footY": 355
+    }
+  },
+  "cursor": {
+    "stand": {
+      "w": 263,
+      "h": 336,
+      "anchorX": 130,
+      "footY": 327
+    },
+    "windup": {
+      "w": 306,
+      "h": 277,
+      "anchorX": 167,
+      "footY": 268
+    },
+    "attack": {
+      "w": 339,
+      "h": 320,
+      "anchorX": 142,
+      "footY": 311
+    },
+    "hurt": {
+      "w": 211,
+      "h": 322,
+      "anchorX": 90,
+      "footY": 313
+    }
+  },
+  "scarlet_scarf_general": {
+    "stand": {
+      "w": 313,
+      "h": 376,
+      "anchorX": 181,
+      "footY": 367
+    },
+    "windup": {
+      "w": 362,
+      "h": 349,
+      "anchorX": 240,
+      "footY": 340
+    },
+    "attack": {
+      "w": 435,
+      "h": 337,
+      "anchorX": 195,
+      "footY": 328
+    },
+    "hurt": {
+      "w": 289,
+      "h": 332,
+      "anchorX": 169,
+      "footY": 323
+    }
+  },
+  "starbeat_great_knight": {
+    "stand": {
+      "w": 324,
+      "h": 384,
+      "anchorX": 169,
+      "footY": 375
+    },
+    "windup": {
+      "w": 356,
+      "h": 377,
+      "anchorX": 194,
+      "footY": 368
+    },
+    "attack": {
+      "w": 372,
+      "h": 365,
+      "anchorX": 211,
+      "footY": 356
+    },
+    "hurt": {
+      "w": 358,
+      "h": 382,
+      "anchorX": 209,
+      "footY": 373
+    }
+  },
+  "lunar_prism_sage": {
+    "stand": {
+      "w": 279,
+      "h": 352,
+      "anchorX": 128,
+      "footY": 343
+    },
+    "windup": {
+      "w": 338,
+      "h": 368,
+      "anchorX": 164,
+      "footY": 359
+    },
+    "attack": {
+      "w": 382,
+      "h": 335,
+      "anchorX": 148,
+      "footY": 326
+    },
+    "hurt": {
+      "w": 297,
+      "h": 342,
+      "anchorX": 135,
+      "footY": 333
+    }
+  },
+  "nocturne_mage_knight": {
+    "stand": {
+      "w": 322,
+      "h": 381,
+      "anchorX": 158,
+      "footY": 372
+    },
+    "windup": {
+      "w": 364,
+      "h": 413,
+      "anchorX": 190,
+      "footY": 404
+    },
+    "attack": {
+      "w": 430,
+      "h": 378,
+      "anchorX": 221,
+      "footY": 369
+    },
+    "hurt": {
+      "w": 372,
+      "h": 374,
+      "anchorX": 202,
+      "footY": 365
+    }
+  },
+  "divine_dragon_matriarch": {
+    "stand": {
+      "w": 313,
+      "h": 364,
+      "anchorX": 161,
+      "footY": 355
+    },
+    "windup": {
+      "w": 333,
+      "h": 388,
+      "anchorX": 177,
+      "footY": 379
+    },
+    "attack": {
+      "w": 436,
+      "h": 365,
+      "anchorX": 176,
+      "footY": 356
+    },
+    "hurt": {
+      "w": 355,
+      "h": 366,
+      "anchorX": 154,
+      "footY": 357
+    }
+  },
+  "astral_sky_dragon": {
+    "stand": {
+      "w": 341,
+      "h": 368,
+      "anchorX": 186,
+      "footY": 359
+    },
+    "windup": {
+      "w": 370,
+      "h": 354,
+      "anchorX": 180,
+      "footY": 345
+    },
+    "attack": {
+      "w": 415,
+      "h": 322,
+      "anchorX": 158,
+      "footY": 313
+    },
+    "hurt": {
+      "w": 281,
+      "h": 330,
+      "anchorX": 145,
+      "footY": 321
+    }
+  },
+  "golden_conch_songstress": {
+    "stand": {
+      "w": 280,
+      "h": 354,
+      "anchorX": 145,
+      "footY": 345
+    },
+    "windup": {
+      "w": 338,
+      "h": 364,
+      "anchorX": 176,
+      "footY": 354
+    },
+    "attack": {
+      "w": 391,
+      "h": 344,
+      "anchorX": 178,
+      "footY": 335
+    },
+    "hurt": {
+      "w": 288,
+      "h": 344,
+      "anchorX": 148,
+      "footY": 334
+    }
+  },
+  "tidecaller_bard": {
+    "stand": {
+      "w": 270,
+      "h": 350,
+      "anchorX": 138,
+      "footY": 341
+    },
+    "windup": {
+      "w": 292,
+      "h": 345,
+      "anchorX": 158,
+      "footY": 336
+    },
+    "attack": {
+      "w": 378,
+      "h": 331,
+      "anchorX": 177,
+      "footY": 322
+    },
+    "hurt": {
+      "w": 299,
+      "h": 330,
+      "anchorX": 132,
+      "footY": 321
+    }
+  },
+  "aurora_narwhal_valkyrie": {
+    "stand": {
+      "w": 420,
+      "h": 356,
+      "anchorX": 217,
+      "footY": 347
+    },
+    "windup": {
+      "w": 382,
+      "h": 421,
+      "anchorX": 188,
+      "footY": 412
+    },
+    "attack": {
+      "w": 488,
+      "h": 378,
+      "anchorX": 237,
+      "footY": 369
+    },
+    "hurt": {
+      "w": 400,
+      "h": 377,
+      "anchorX": 214,
+      "footY": 368
+    }
+  },
+  "dreamweaver_high_priestess": {
+    "stand": {
+      "w": 343,
+      "h": 368,
+      "anchorX": 175,
+      "footY": 359
+    },
+    "windup": {
+      "w": 370,
+      "h": 388,
+      "anchorX": 166,
+      "footY": 379
+    },
+    "attack": {
+      "w": 424,
+      "h": 357,
+      "anchorX": 180,
+      "footY": 348
+    },
+    "hurt": {
+      "w": 357,
+      "h": 357,
+      "anchorX": 187,
+      "footY": 348
+    }
+  },
+  "blink_cursor_assassin": {
+    "stand": {
+      "w": 288,
+      "h": 342,
+      "anchorX": 144,
+      "footY": 333
+    },
+    "windup": {
+      "w": 292,
+      "h": 322,
+      "anchorX": 183,
+      "footY": 313
+    },
+    "attack": {
+      "w": 371,
+      "h": 336,
+      "anchorX": 169,
+      "footY": 327
+    },
+    "hurt": {
+      "w": 258,
+      "h": 332,
+      "anchorX": 142,
+      "footY": 323
+    }
+  },
+  "master_treasure_rogue": {
+    "stand": {
+      "w": 272,
+      "h": 358,
+      "anchorX": 147,
+      "footY": 349
+    },
+    "windup": {
+      "w": 269,
+      "h": 357,
+      "anchorX": 135,
+      "footY": 348
+    },
+    "attack": {
+      "w": 394,
+      "h": 346,
+      "anchorX": 154,
+      "footY": 337
+    },
+    "hurt": {
+      "w": 286,
+      "h": 347,
+      "anchorX": 137,
+      "footY": 338
+    }
+  },
+  "deepseek_engage": {
+    "stand": {
+      "w": 280,
+      "h": 338,
+      "anchorX": 147,
+      "footY": 329
+    },
+    "windup": {
+      "w": 306,
+      "h": 354,
+      "anchorX": 152,
+      "footY": 345
+    },
+    "attack": {
+      "w": 378,
+      "h": 317,
+      "anchorX": 140,
+      "footY": 308
+    },
+    "hurt": {
+      "w": 287,
+      "h": 317,
+      "anchorX": 152,
+      "footY": 308
+    }
+  },
+  "qwen_engage": {
+    "stand": {
+      "w": 200,
+      "h": 336,
+      "anchorX": 94,
+      "footY": 327
+    },
+    "windup": {
+      "w": 298,
+      "h": 343,
+      "anchorX": 139,
+      "footY": 334
+    },
+    "attack": {
+      "w": 351,
+      "h": 326,
+      "anchorX": 146,
+      "footY": 317
+    },
+    "hurt": {
+      "w": 284,
+      "h": 325,
+      "anchorX": 141,
+      "footY": 316
+    }
+  },
+  "kimi_engage": {
+    "stand": {
+      "w": 264,
+      "h": 338,
+      "anchorX": 103,
+      "footY": 329
+    },
+    "windup": {
+      "w": 291,
+      "h": 329,
+      "anchorX": 126,
+      "footY": 320
+    },
+    "attack": {
+      "w": 355,
+      "h": 321,
+      "anchorX": 131,
+      "footY": 312
+    },
+    "hurt": {
+      "w": 275,
+      "h": 321,
+      "anchorX": 134,
+      "footY": 312
+    }
+  },
+  "gpt_engage": {
+    "stand": {
+      "w": 317,
+      "h": 352,
+      "anchorX": 154,
+      "footY": 343
+    },
+    "windup": {
+      "w": 359,
+      "h": 351,
+      "anchorX": 181,
+      "footY": 342
+    },
+    "attack": {
+      "w": 402,
+      "h": 351,
+      "anchorX": 175,
+      "footY": 342
+    },
+    "hurt": {
+      "w": 317,
+      "h": 352,
+      "anchorX": 151,
+      "footY": 343
+    }
+  },
+  "updream_engage": {
+    "stand": {
+      "w": 354,
+      "h": 366,
+      "anchorX": 179,
+      "footY": 357
+    },
+    "windup": {
+      "w": 355,
+      "h": 380,
+      "anchorX": 169,
+      "footY": 371
+    },
+    "attack": {
+      "w": 423,
+      "h": 359,
+      "anchorX": 184,
+      "footY": 350
+    },
+    "hurt": {
+      "w": 371,
+      "h": 358,
+      "anchorX": 188,
+      "footY": 349
+    }
+  },
+  "minimax_engage": {
+    "stand": {
+      "w": 264,
+      "h": 340,
+      "anchorX": 146,
+      "footY": 330
+    },
+    "windup": {
+      "w": 316,
+      "h": 338,
+      "anchorX": 184,
+      "footY": 329
+    },
+    "attack": {
+      "w": 391,
+      "h": 331,
+      "anchorX": 166,
+      "footY": 322
+    },
+    "hurt": {
+      "w": 283,
+      "h": 331,
+      "anchorX": 142,
+      "footY": 321
+    }
+  },
+  "cursor_engage": {
+    "stand": {
+      "w": 298,
+      "h": 336,
+      "anchorX": 155,
+      "footY": 327
+    },
+    "windup": {
+      "w": 309,
+      "h": 315,
+      "anchorX": 172,
+      "footY": 306
+    },
+    "attack": {
+      "w": 387,
+      "h": 331,
+      "anchorX": 163,
+      "footY": 322
+    },
+    "hurt": {
+      "w": 315,
+      "h": 326,
+      "anchorX": 153,
+      "footY": 317
+    }
+  },
+  "xiaofeiyu": {
+    "stand": {
+      "w": 282,
+      "h": 336,
+      "anchorX": 125,
+      "footY": 327
+    },
+    "windup": {
+      "w": 292,
+      "h": 353,
+      "anchorX": 136,
+      "footY": 344
+    },
+    "attack": {
+      "w": 361,
+      "h": 314,
+      "anchorX": 144,
+      "footY": 305
+    },
+    "hurt": {
+      "w": 251,
+      "h": 314,
+      "anchorX": 122,
+      "footY": 305
+    }
+  },
+  "opencode": {
+    "stand": {
+      "w": 227,
+      "h": 344,
+      "anchorX": 111,
+      "footY": 335
+    },
+    "windup": {
+      "w": 264,
+      "h": 339,
+      "anchorX": 95,
+      "footY": 330
+    },
+    "attack": {
+      "w": 305,
+      "h": 330,
+      "anchorX": 102,
+      "footY": 321
+    },
+    "hurt": {
+      "w": 248,
+      "h": 331,
+      "anchorX": 99,
+      "footY": 322
+    }
+  },
+  "suno": {
+    "stand": {
+      "w": 261,
+      "h": 340,
+      "anchorX": 141,
+      "footY": 330
+    },
+    "windup": {
+      "w": 347,
+      "h": 356,
+      "anchorX": 172,
+      "footY": 346
+    },
+    "attack": {
+      "w": 394,
+      "h": 333,
+      "anchorX": 160,
+      "footY": 323
+    },
+    "hurt": {
+      "w": 288,
+      "h": 332,
+      "anchorX": 137,
+      "footY": 322
+    }
+  },
+  "rwkv": {
+    "stand": {
+      "w": 271,
+      "h": 342,
+      "anchorX": 135,
+      "footY": 333
+    },
+    "windup": {
+      "w": 317,
+      "h": 340,
+      "anchorX": 167,
+      "footY": 331
+    },
+    "attack": {
+      "w": 358,
+      "h": 327,
+      "anchorX": 147,
+      "footY": 318
+    },
+    "hurt": {
+      "w": 285,
+      "h": 330,
+      "anchorX": 134,
+      "footY": 321
+    }
+  },
+  "terra": {
+    "stand": {
+      "w": 236,
+      "h": 352,
+      "anchorX": 122,
+      "footY": 343
+    },
+    "windup": {
+      "w": 308,
+      "h": 348,
+      "anchorX": 165,
+      "footY": 339
+    },
+    "attack": {
+      "w": 379,
+      "h": 332,
+      "anchorX": 158,
+      "footY": 323
+    },
+    "hurt": {
+      "w": 259,
+      "h": 332,
+      "anchorX": 129,
+      "footY": 323
+    }
+  },
+  "sol": {
+    "stand": {
+      "w": 282,
+      "h": 352,
+      "anchorX": 138,
+      "footY": 343
+    },
+    "windup": {
+      "w": 333,
+      "h": 363,
+      "anchorX": 168,
+      "footY": 354
+    },
+    "attack": {
+      "w": 408,
+      "h": 339,
+      "anchorX": 160,
+      "footY": 330
+    },
+    "hurt": {
+      "w": 289,
+      "h": 339,
+      "anchorX": 145,
+      "footY": 330
+    }
+  },
+  "luna": {
+    "stand": {
+      "w": 276,
+      "h": 352,
+      "anchorX": 137,
+      "footY": 343
+    },
+    "windup": {
+      "w": 315,
+      "h": 357,
+      "anchorX": 149,
+      "footY": 348
+    },
+    "attack": {
+      "w": 421,
+      "h": 352,
+      "anchorX": 171,
+      "footY": 343
+    },
+    "hurt": {
+      "w": 292,
+      "h": 353,
+      "anchorX": 145,
+      "footY": 344
+    }
+  },
+  "copilot": {
+    "stand": {
+      "w": 322,
+      "h": 376,
+      "anchorX": 166,
+      "footY": 367
+    },
+    "windup": {
+      "w": 360,
+      "h": 369,
+      "anchorX": 183,
+      "footY": 360
+    },
+    "attack": {
+      "w": 366,
+      "h": 363,
+      "anchorX": 198,
+      "footY": 354
+    },
+    "hurt": {
+      "w": 356,
+      "h": 374,
+      "anchorX": 182,
+      "footY": 365
+    }
+  },
+  "windsurf": {
+    "stand": {
+      "w": 320,
+      "h": 376,
+      "anchorX": 149,
+      "footY": 367
+    },
+    "windup": {
+      "w": 354,
+      "h": 371,
+      "anchorX": 178,
+      "footY": 362
+    },
+    "attack": {
+      "w": 360,
+      "h": 356,
+      "anchorX": 189,
+      "footY": 347
+    },
+    "hurt": {
+      "w": 346,
+      "h": 357,
+      "anchorX": 180,
+      "footY": 348
+    }
+  },
+  "devin": {
+    "stand": {
+      "w": 344,
+      "h": 366,
+      "anchorX": 205,
+      "footY": 357
+    },
+    "windup": {
+      "w": 346,
+      "h": 375,
+      "anchorX": 218,
+      "footY": 366
+    },
+    "attack": {
+      "w": 386,
+      "h": 334,
+      "anchorX": 219,
+      "footY": 325
+    },
+    "hurt": {
+      "w": 361,
+      "h": 356,
+      "anchorX": 205,
+      "footY": 347
+    }
+  },
+  "perplexity": {
+    "stand": {
+      "w": 270,
+      "h": 342,
+      "anchorX": 114,
+      "footY": 333
+    },
+    "windup": {
+      "w": 294,
+      "h": 367,
+      "anchorX": 127,
+      "footY": 358
+    },
+    "attack": {
+      "w": 389,
+      "h": 325,
+      "anchorX": 142,
+      "footY": 316
+    },
+    "hurt": {
+      "w": 302,
+      "h": 325,
+      "anchorX": 140,
+      "footY": 316
+    }
+  },
+  "ernie": {
+    "stand": {
+      "w": 269,
+      "h": 342,
+      "anchorX": 127,
+      "footY": 333
+    },
+    "windup": {
+      "w": 297,
+      "h": 360,
+      "anchorX": 147,
+      "footY": 351
+    },
+    "attack": {
+      "w": 338,
+      "h": 331,
+      "anchorX": 133,
+      "footY": 322
+    },
+    "hurt": {
+      "w": 317,
+      "h": 331,
+      "anchorX": 160,
+      "footY": 322
+    }
+  },
+  "huggingface": {
+    "stand": {
+      "w": 217,
+      "h": 340,
+      "anchorX": 96,
+      "footY": 331
+    },
+    "windup": {
+      "w": 236,
+      "h": 328,
+      "anchorX": 135,
+      "footY": 319
+    },
+    "attack": {
+      "w": 349,
+      "h": 317,
+      "anchorX": 106,
+      "footY": 308
+    },
+    "hurt": {
+      "w": 204,
+      "h": 323,
+      "anchorX": 103,
+      "footY": 314
+    }
+  },
+  "glm": {
+    "stand": {
+      "w": 253,
+      "h": 342,
+      "anchorX": 115,
+      "footY": 333
+    },
+    "windup": {
+      "w": 329,
+      "h": 338,
+      "anchorX": 145,
+      "footY": 329
+    },
+    "attack": {
+      "w": 384,
+      "h": 343,
+      "anchorX": 144,
+      "footY": 334
+    },
+    "hurt": {
+      "w": 261,
+      "h": 327,
+      "anchorX": 138,
+      "footY": 318
+    }
+  },
+  "sora": {
+    "stand": {
+      "w": 332,
+      "h": 380,
+      "anchorX": 167,
+      "footY": 371
+    },
+    "windup": {
+      "w": 378,
+      "h": 376,
+      "anchorX": 203,
+      "footY": 367
+    },
+    "attack": {
+      "w": 365,
+      "h": 366,
+      "anchorX": 200,
+      "footY": 357
+    },
+    "hurt": {
+      "w": 362,
+      "h": 377,
+      "anchorX": 184,
+      "footY": 368
+    }
+  },
+  "midjourney": {
+    "stand": {
+      "w": 270,
+      "h": 342,
+      "anchorX": 124,
+      "footY": 333
+    },
+    "windup": {
+      "w": 302,
+      "h": 350,
+      "anchorX": 142,
+      "footY": 341
+    },
+    "attack": {
+      "w": 396,
+      "h": 330,
+      "anchorX": 161,
+      "footY": 321
+    },
+    "hurt": {
+      "w": 298,
+      "h": 327,
+      "anchorX": 158,
+      "footY": 318
+    }
+  },
+  "sd": {
+    "stand": {
+      "w": 257,
+      "h": 342,
+      "anchorX": 122,
+      "footY": 333
+    },
+    "windup": {
+      "w": 307,
+      "h": 343,
+      "anchorX": 160,
+      "footY": 334
+    },
+    "attack": {
+      "w": 358,
+      "h": 332,
+      "anchorX": 116,
+      "footY": 323
+    },
+    "hurt": {
+      "w": 261,
+      "h": 336,
+      "anchorX": 110,
+      "footY": 327
+    }
+  },
+  "kling": {
+    "stand": {
+      "w": 343,
+      "h": 380,
+      "anchorX": 176,
+      "footY": 371
+    },
+    "windup": {
+      "w": 372,
+      "h": 380,
+      "anchorX": 198,
+      "footY": 371
+    },
+    "attack": {
+      "w": 369,
+      "h": 370,
+      "anchorX": 195,
+      "footY": 361
+    },
+    "hurt": {
+      "w": 372,
+      "h": 372,
+      "anchorX": 188,
+      "footY": 363
+    }
+  },
+  "runway": {
+    "stand": {
+      "w": 248,
+      "h": 342,
+      "anchorX": 121,
+      "footY": 333
+    },
+    "windup": {
+      "w": 302,
+      "h": 315,
+      "anchorX": 197,
+      "footY": 306
+    },
+    "attack": {
+      "w": 353,
+      "h": 320,
+      "anchorX": 188,
+      "footY": 311
+    },
+    "hurt": {
+      "w": 333,
+      "h": 317,
+      "anchorX": 170,
+      "footY": 308
+    }
+  },
+  "v0": {
+    "stand": {
+      "w": 259,
+      "h": 346,
+      "anchorX": 122,
+      "footY": 337
+    },
+    "windup": {
+      "w": 308,
+      "h": 394,
+      "anchorX": 130,
+      "footY": 385
+    },
+    "attack": {
+      "w": 410,
+      "h": 334,
+      "anchorX": 147,
+      "footY": 325
+    },
+    "hurt": {
+      "w": 330,
+      "h": 331,
+      "anchorX": 144,
+      "footY": 322
+    }
+  },
+  "flux": {
+    "stand": {
+      "w": 271,
+      "h": 344,
+      "anchorX": 106,
+      "footY": 335
+    },
+    "windup": {
+      "w": 304,
+      "h": 360,
+      "anchorX": 120,
+      "footY": 351
+    },
+    "attack": {
+      "w": 374,
+      "h": 344,
+      "anchorX": 159,
+      "footY": 335
+    },
+    "hurt": {
+      "w": 280,
+      "h": 338,
+      "anchorX": 125,
+      "footY": 329
+    }
+  },
+  "fable52_ally": {
+    "stand": {
+      "w": 339,
+      "h": 376,
+      "anchorX": 175,
+      "footY": 367
+    },
+    "windup": {
+      "w": 355,
+      "h": 399,
+      "anchorX": 208,
+      "footY": 389
+    },
+    "attack": {
+      "w": 416,
+      "h": 382,
+      "anchorX": 230,
+      "footY": 373
+    },
+    "hurt": {
+      "w": 375,
+      "h": 378,
+      "anchorX": 212,
+      "footY": 369
+    }
+  },
+  "null_archon_ally": {
+    "stand": {
+      "w": 249,
+      "h": 370,
+      "anchorX": 128,
+      "footY": 361
+    },
+    "windup": {
+      "w": 326,
+      "h": 370,
+      "anchorX": 160,
+      "footY": 361
+    },
+    "attack": {
+      "w": 346,
+      "h": 373,
+      "anchorX": 123,
+      "footY": 364
+    },
+    "hurt": {
+      "w": 277,
+      "h": 368,
+      "anchorX": 144,
+      "footY": 359
+    }
+  },
+  "xiaofeiyu_engage": {
+    "stand": {
+      "w": 261,
+      "h": 336,
+      "anchorX": 108,
+      "footY": 327
+    },
+    "windup": {
+      "w": 288,
+      "h": 341,
+      "anchorX": 121,
+      "footY": 332
+    },
+    "attack": {
+      "w": 414,
+      "h": 331,
+      "anchorX": 167,
+      "footY": 322
+    },
+    "hurt": {
+      "w": 286,
+      "h": 332,
+      "anchorX": 161,
+      "footY": 323
+    }
+  },
+  "opencode_engage": {
+    "stand": {
+      "w": 284,
+      "h": 344,
+      "anchorX": 120,
+      "footY": 335
+    },
+    "windup": {
+      "w": 305,
+      "h": 341,
+      "anchorX": 138,
+      "footY": 332
+    },
+    "attack": {
+      "w": 372,
+      "h": 338,
+      "anchorX": 141,
+      "footY": 329
+    },
+    "hurt": {
+      "w": 307,
+      "h": 338,
+      "anchorX": 138,
+      "footY": 329
+    }
+  },
+  "suno_engage": {
+    "stand": {
+      "w": 256,
+      "h": 340,
+      "anchorX": 130,
+      "footY": 331
+    },
+    "windup": {
+      "w": 313,
+      "h": 334,
+      "anchorX": 148,
+      "footY": 325
+    },
+    "attack": {
+      "w": 351,
+      "h": 336,
+      "anchorX": 133,
+      "footY": 327
+    },
+    "hurt": {
+      "w": 264,
+      "h": 331,
+      "anchorX": 124,
+      "footY": 322
+    }
+  },
+  "rwkv_engage": {
+    "stand": {
+      "w": 309,
+      "h": 342,
+      "anchorX": 158,
+      "footY": 333
+    },
+    "windup": {
+      "w": 314,
+      "h": 348,
+      "anchorX": 133,
+      "footY": 339
+    },
+    "attack": {
+      "w": 361,
+      "h": 333,
+      "anchorX": 139,
+      "footY": 324
+    },
+    "hurt": {
+      "w": 318,
+      "h": 328,
+      "anchorX": 137,
+      "footY": 319
+    }
+  },
+  "terra_engage": {
+    "stand": {
+      "w": 283,
+      "h": 352,
+      "anchorX": 148,
+      "footY": 343
+    },
+    "windup": {
+      "w": 303,
+      "h": 345,
+      "anchorX": 165,
+      "footY": 336
+    },
+    "attack": {
+      "w": 403,
+      "h": 344,
+      "anchorX": 169,
+      "footY": 335
+    },
+    "hurt": {
+      "w": 283,
+      "h": 343,
+      "anchorX": 145,
+      "footY": 334
+    }
+  },
+  "sol_engage": {
+    "stand": {
+      "w": 313,
+      "h": 352,
+      "anchorX": 159,
+      "footY": 343
+    },
+    "windup": {
+      "w": 349,
+      "h": 375,
+      "anchorX": 155,
+      "footY": 366
+    },
+    "attack": {
+      "w": 425,
+      "h": 350,
+      "anchorX": 167,
+      "footY": 341
+    },
+    "hurt": {
+      "w": 341,
+      "h": 351,
+      "anchorX": 150,
+      "footY": 342
+    }
+  },
+  "luna_engage": {
+    "stand": {
+      "w": 293,
+      "h": 352,
+      "anchorX": 152,
+      "footY": 343
+    },
+    "windup": {
+      "w": 339,
+      "h": 352,
+      "anchorX": 168,
+      "footY": 343
+    },
+    "attack": {
+      "w": 407,
+      "h": 351,
+      "anchorX": 166,
+      "footY": 342
+    },
+    "hurt": {
+      "w": 292,
+      "h": 353,
+      "anchorX": 145,
+      "footY": 344
+    }
+  },
+  "copilot_engage": {
+    "stand": {
+      "w": 320,
+      "h": 376,
+      "anchorX": 149,
+      "footY": 367
+    },
+    "windup": {
+      "w": 363,
+      "h": 363,
+      "anchorX": 179,
+      "footY": 354
+    },
+    "attack": {
+      "w": 366,
+      "h": 369,
+      "anchorX": 196,
+      "footY": 360
+    },
+    "hurt": {
+      "w": 352,
+      "h": 357,
+      "anchorX": 182,
+      "footY": 348
+    }
+  },
+  "windsurf_engage": {
+    "stand": {
+      "w": 313,
+      "h": 376,
+      "anchorX": 156,
+      "footY": 367
+    },
+    "windup": {
+      "w": 346,
+      "h": 358,
+      "anchorX": 170,
+      "footY": 349
+    },
+    "attack": {
+      "w": 383,
+      "h": 349,
+      "anchorX": 192,
+      "footY": 340
+    },
+    "hurt": {
+      "w": 349,
+      "h": 365,
+      "anchorX": 197,
+      "footY": 356
+    }
+  },
+  "devin_engage": {
+    "stand": {
+      "w": 342,
+      "h": 366,
+      "anchorX": 193,
+      "footY": 357
+    },
+    "windup": {
+      "w": 333,
+      "h": 361,
+      "anchorX": 201,
+      "footY": 352
+    },
+    "attack": {
+      "w": 373,
+      "h": 346,
+      "anchorX": 192,
+      "footY": 337
+    },
+    "hurt": {
+      "w": 347,
+      "h": 349,
+      "anchorX": 193,
+      "footY": 340
+    }
+  },
+  "perplexity_engage": {
+    "stand": {
+      "w": 253,
+      "h": 342,
+      "anchorX": 108,
+      "footY": 333
+    },
+    "windup": {
+      "w": 271,
+      "h": 337,
+      "anchorX": 123,
+      "footY": 328
+    },
+    "attack": {
+      "w": 359,
+      "h": 326,
+      "anchorX": 130,
+      "footY": 317
+    },
+    "hurt": {
+      "w": 277,
+      "h": 327,
+      "anchorX": 128,
+      "footY": 318
+    }
+  },
+  "ernie_engage": {
+    "stand": {
+      "w": 263,
+      "h": 342,
+      "anchorX": 137,
+      "footY": 333
+    },
+    "windup": {
+      "w": 286,
+      "h": 341,
+      "anchorX": 139,
+      "footY": 332
+    },
+    "attack": {
+      "w": 335,
+      "h": 336,
+      "anchorX": 155,
+      "footY": 327
+    },
+    "hurt": {
+      "w": 300,
+      "h": 335,
+      "anchorX": 154,
+      "footY": 326
+    }
+  },
+  "huggingface_engage": {
+    "stand": {
+      "w": 210,
+      "h": 342,
+      "anchorX": 108,
+      "footY": 333
+    },
+    "windup": {
+      "w": 287,
+      "h": 333,
+      "anchorX": 169,
+      "footY": 324
+    },
+    "attack": {
+      "w": 361,
+      "h": 325,
+      "anchorX": 129,
+      "footY": 316
+    },
+    "hurt": {
+      "w": 220,
+      "h": 330,
+      "anchorX": 113,
+      "footY": 320
+    }
+  },
+  "glm_engage": {
+    "stand": {
+      "w": 269,
+      "h": 342,
+      "anchorX": 128,
+      "footY": 333
+    },
+    "windup": {
+      "w": 322,
+      "h": 338,
+      "anchorX": 160,
+      "footY": 329
+    },
+    "attack": {
+      "w": 369,
+      "h": 343,
+      "anchorX": 139,
+      "footY": 334
+    },
+    "hurt": {
+      "w": 303,
+      "h": 343,
+      "anchorX": 151,
+      "footY": 334
+    }
+  },
+  "sora_engage": {
+    "stand": {
+      "w": 335,
+      "h": 378,
+      "anchorX": 166,
+      "footY": 369
+    },
+    "windup": {
+      "w": 406,
+      "h": 379,
+      "anchorX": 208,
+      "footY": 370
+    },
+    "attack": {
+      "w": 365,
+      "h": 350,
+      "anchorX": 196,
+      "footY": 341
+    },
+    "hurt": {
+      "w": 353,
+      "h": 377,
+      "anchorX": 183,
+      "footY": 368
+    }
+  },
+  "midjourney_engage": {
+    "stand": {
+      "w": 255,
+      "h": 342,
+      "anchorX": 122,
+      "footY": 333
+    },
+    "windup": {
+      "w": 277,
+      "h": 342,
+      "anchorX": 140,
+      "footY": 333
+    },
+    "attack": {
+      "w": 362,
+      "h": 333,
+      "anchorX": 159,
+      "footY": 324
+    },
+    "hurt": {
+      "w": 273,
+      "h": 332,
+      "anchorX": 137,
+      "footY": 323
+    }
+  },
+  "sd_engage": {
+    "stand": {
+      "w": 289,
+      "h": 342,
+      "anchorX": 152,
+      "footY": 333
+    },
+    "windup": {
+      "w": 299,
+      "h": 341,
+      "anchorX": 161,
+      "footY": 332
+    },
+    "attack": {
+      "w": 362,
+      "h": 333,
+      "anchorX": 164,
+      "footY": 324
+    },
+    "hurt": {
+      "w": 283,
+      "h": 335,
+      "anchorX": 138,
+      "footY": 326
+    }
+  },
+  "kling_engage": {
+    "stand": {
+      "w": 320,
+      "h": 380,
+      "anchorX": 171,
+      "footY": 371
+    },
+    "windup": {
+      "w": 352,
+      "h": 368,
+      "anchorX": 180,
+      "footY": 359
+    },
+    "attack": {
+      "w": 366,
+      "h": 373,
+      "anchorX": 178,
+      "footY": 364
+    },
+    "hurt": {
+      "w": 366,
+      "h": 378,
+      "anchorX": 177,
+      "footY": 369
+    }
+  },
+  "runway_engage": {
+    "stand": {
+      "w": 257,
+      "h": 342,
+      "anchorX": 125,
+      "footY": 333
+    },
+    "windup": {
+      "w": 285,
+      "h": 313,
+      "anchorX": 160,
+      "footY": 304
+    },
+    "attack": {
+      "w": 332,
+      "h": 333,
+      "anchorX": 181,
+      "footY": 324
+    },
+    "hurt": {
+      "w": 291,
+      "h": 336,
+      "anchorX": 145,
+      "footY": 327
+    }
+  },
+  "v0_engage": {
+    "stand": {
+      "w": 281,
+      "h": 346,
+      "anchorX": 145,
+      "footY": 337
+    },
+    "windup": {
+      "w": 311,
+      "h": 360,
+      "anchorX": 142,
+      "footY": 351
+    },
+    "attack": {
+      "w": 381,
+      "h": 339,
+      "anchorX": 142,
+      "footY": 330
+    },
+    "hurt": {
+      "w": 305,
+      "h": 339,
+      "anchorX": 146,
+      "footY": 330
+    }
+  },
+  "flux_engage": {
+    "stand": {
+      "w": 284,
+      "h": 344,
+      "anchorX": 130,
+      "footY": 335
+    },
+    "windup": {
+      "w": 305,
+      "h": 336,
+      "anchorX": 135,
+      "footY": 326
+    },
+    "attack": {
+      "w": 345,
+      "h": 330,
+      "anchorX": 146,
+      "footY": 321
+    },
+    "hurt": {
+      "w": 267,
+      "h": 330,
+      "anchorX": 121,
+      "footY": 321
+    }
+  },
+  "fable52_ally_engage": {
+    "stand": {
+      "w": 317,
+      "h": 376,
+      "anchorX": 161,
+      "footY": 367
+    },
+    "windup": {
+      "w": 330,
+      "h": 369,
+      "anchorX": 184,
+      "footY": 360
+    },
+    "attack": {
+      "w": 386,
+      "h": 383,
+      "anchorX": 209,
+      "footY": 374
+    },
+    "hurt": {
+      "w": 350,
+      "h": 379,
+      "anchorX": 192,
+      "footY": 370
+    }
+  },
+  "null_archon_ally_engage": {
+    "stand": {
+      "w": 311,
+      "h": 370,
+      "anchorX": 156,
+      "footY": 361
+    },
+    "windup": {
+      "w": 330,
+      "h": 368,
+      "anchorX": 153,
+      "footY": 359
+    },
+    "attack": {
+      "w": 400,
+      "h": 370,
+      "anchorX": 137,
+      "footY": 361
+    },
+    "hurt": {
+      "w": 317,
+      "h": 367,
+      "anchorX": 133,
+      "footY": 358
+    }
+  },
+  "boss_bastion": {
+    "stand": {
+      "w": 253,
+      "h": 362,
+      "anchorX": 120,
+      "footY": 353
+    },
+    "windup": {
+      "w": 343,
+      "h": 334,
+      "anchorX": 218,
+      "footY": 325
+    },
+    "attack": {
+      "w": 418,
+      "h": 322,
+      "anchorX": 188,
+      "footY": 313
+    },
+    "hurt": {
+      "w": 282,
+      "h": 317,
+      "anchorX": 162,
+      "footY": 308
+    }
+  },
+  "boss_vex": {
+    "stand": {
+      "w": 236,
+      "h": 344,
+      "anchorX": 129,
+      "footY": 335
+    },
+    "windup": {
+      "w": 271,
+      "h": 286,
+      "anchorX": 159,
+      "footY": 277
+    },
+    "attack": {
+      "w": 333,
+      "h": 272,
+      "anchorX": 174,
+      "footY": 263
+    },
+    "hurt": {
+      "w": 303,
+      "h": 273,
+      "anchorX": 131,
+      "footY": 264
+    }
+  },
+  "boss_ravager": {
+    "stand": {
+      "w": 239,
+      "h": 352,
+      "anchorX": 130,
+      "footY": 343
+    },
+    "windup": {
+      "w": 283,
+      "h": 353,
+      "anchorX": 159,
+      "footY": 344
+    },
+    "attack": {
+      "w": 402,
+      "h": 323,
+      "anchorX": 189,
+      "footY": 314
+    },
+    "hurt": {
+      "w": 316,
+      "h": 319,
+      "anchorX": 139,
+      "footY": 310
+    }
+  },
+  "boss_vane": {
+    "stand": {
+      "w": 267,
+      "h": 344,
+      "anchorX": 132,
+      "footY": 335
+    },
+    "windup": {
+      "w": 297,
+      "h": 311,
+      "anchorX": 203,
+      "footY": 302
+    },
+    "attack": {
+      "w": 292,
+      "h": 318,
+      "anchorX": 128,
+      "footY": 309
+    },
+    "hurt": {
+      "w": 278,
+      "h": 315,
+      "anchorX": 120,
+      "footY": 306
+    }
+  },
+  "boss_rampart": {
+    "stand": {
+      "w": 272,
+      "h": 362,
+      "anchorX": 134,
+      "footY": 353
+    },
+    "windup": {
+      "w": 330,
+      "h": 320,
+      "anchorX": 170,
+      "footY": 311
+    },
+    "attack": {
+      "w": 357,
+      "h": 312,
+      "anchorX": 200,
+      "footY": 303
+    },
+    "hurt": {
+      "w": 341,
+      "h": 315,
+      "anchorX": 201,
+      "footY": 306
+    }
+  },
+  "boss_somnus": {
+    "stand": {
+      "w": 273,
+      "h": 348,
+      "anchorX": 123,
+      "footY": 339
+    },
+    "windup": {
+      "w": 311,
+      "h": 363,
+      "anchorX": 129,
+      "footY": 354
+    },
+    "attack": {
+      "w": 335,
+      "h": 344,
+      "anchorX": 112,
+      "footY": 335
+    },
+    "hurt": {
+      "w": 289,
+      "h": 344,
+      "anchorX": 146,
+      "footY": 335
+    }
+  },
+  "boss_gatekeeper": {
+    "stand": {
+      "w": 249,
+      "h": 362,
+      "anchorX": 132,
+      "footY": 353
+    },
+    "windup": {
+      "w": 320,
+      "h": 347,
+      "anchorX": 169,
+      "footY": 338
+    },
+    "attack": {
+      "w": 361,
+      "h": 318,
+      "anchorX": 162,
+      "footY": 309
+    },
+    "hurt": {
+      "w": 301,
+      "h": 316,
+      "anchorX": 189,
+      "footY": 307
+    }
+  },
+  "boss_glacier": {
+    "stand": {
+      "w": 250,
+      "h": 348,
+      "anchorX": 132,
+      "footY": 339
+    },
+    "windup": {
+      "w": 306,
+      "h": 349,
+      "anchorX": 143,
+      "footY": 340
+    },
+    "attack": {
+      "w": 357,
+      "h": 325,
+      "anchorX": 148,
+      "footY": 316
+    },
+    "hurt": {
+      "w": 270,
+      "h": 323,
+      "anchorX": 142,
+      "footY": 314
+    }
+  },
+  "boss_pontiff": {
+    "stand": {
+      "w": 222,
+      "h": 352,
+      "anchorX": 108,
+      "footY": 343
+    },
+    "windup": {
+      "w": 270,
+      "h": 366,
+      "anchorX": 126,
+      "footY": 357
+    },
+    "attack": {
+      "w": 381,
+      "h": 344,
+      "anchorX": 157,
+      "footY": 335
+    },
+    "hurt": {
+      "w": 247,
+      "h": 339,
+      "anchorX": 134,
+      "footY": 330
+    }
+  },
+  "boss_blackbox": {
+    "stand": {
+      "w": 248,
+      "h": 348,
+      "anchorX": 105,
+      "footY": 339
+    },
+    "windup": {
+      "w": 295,
+      "h": 368,
+      "anchorX": 112,
+      "footY": 359
+    },
+    "attack": {
+      "w": 363,
+      "h": 322,
+      "anchorX": 120,
+      "footY": 313
+    },
+    "hurt": {
+      "w": 265,
+      "h": 323,
+      "anchorX": 120,
+      "footY": 314
+    }
+  },
+  "boss_barnacle": {
+    "stand": {
+      "w": 236,
+      "h": 352,
+      "anchorX": 127,
+      "footY": 343
+    },
+    "windup": {
+      "w": 336,
+      "h": 343,
+      "anchorX": 184,
+      "footY": 334
+    },
+    "attack": {
+      "w": 352,
+      "h": 316,
+      "anchorX": 174,
+      "footY": 307
+    },
+    "hurt": {
+      "w": 279,
+      "h": 320,
+      "anchorX": 148,
+      "footY": 311
+    }
+  },
+  "boss_ironwall": {
+    "stand": {
+      "w": 246,
+      "h": 364,
+      "anchorX": 123,
+      "footY": 355
+    },
+    "windup": {
+      "w": 334,
+      "h": 329,
+      "anchorX": 214,
+      "footY": 320
+    },
+    "attack": {
+      "w": 415,
+      "h": 333,
+      "anchorX": 211,
+      "footY": 324
+    },
+    "hurt": {
+      "w": 284,
+      "h": 329,
+      "anchorX": 160,
+      "footY": 320
+    }
+  },
+  "boss_mirage": {
+    "stand": {
+      "w": 231,
+      "h": 348,
+      "anchorX": 118,
+      "footY": 339
+    },
+    "windup": {
+      "w": 290,
+      "h": 364,
+      "anchorX": 126,
+      "footY": 355
+    },
+    "attack": {
+      "w": 348,
+      "h": 322,
+      "anchorX": 139,
+      "footY": 313
+    },
+    "hurt": {
+      "w": 257,
+      "h": 322,
+      "anchorX": 111,
+      "footY": 313
+    }
+  },
+  "boss_hush": {
+    "stand": {
+      "w": 280,
+      "h": 348,
+      "anchorX": 126,
+      "footY": 339
+    },
+    "windup": {
+      "w": 294,
+      "h": 361,
+      "anchorX": 137,
+      "footY": 352
+    },
+    "attack": {
+      "w": 322,
+      "h": 337,
+      "anchorX": 117,
+      "footY": 328
+    },
+    "hurt": {
+      "w": 261,
+      "h": 331,
+      "anchorX": 146,
+      "footY": 322
+    }
+  },
+  "deepsea_archmage": {
+    "stand": {
+      "w": 335,
+      "h": 344,
+      "anchorX": 178,
+      "footY": 335
+    },
+    "windup": {
+      "w": 372,
+      "h": 384,
+      "anchorX": 187,
+      "footY": 375
+    },
+    "attack": {
+      "w": 439,
+      "h": 327,
+      "anchorX": 175,
+      "footY": 318
+    },
+    "hurt": {
+      "w": 372,
+      "h": 326,
+      "anchorX": 194,
+      "footY": 317
+    }
+  },
+  "starwhale_mage_knight": {
+    "stand": {
+      "w": 397,
+      "h": 376,
+      "anchorX": 210,
+      "footY": 367
+    },
+    "windup": {
+      "w": 401,
+      "h": 363,
+      "anchorX": 202,
+      "footY": 354
+    },
+    "attack": {
+      "w": 425,
+      "h": 340,
+      "anchorX": 237,
+      "footY": 331
+    },
+    "hurt": {
+      "w": 405,
+      "h": 333,
+      "anchorX": 216,
+      "footY": 324
+    }
+  },
+  "ballista_commandant": {
+    "stand": {
+      "w": 269,
+      "h": 364,
+      "anchorX": 134,
+      "footY": 355
+    },
+    "windup": {
+      "w": 325,
+      "h": 358,
+      "anchorX": 128,
+      "footY": 349
+    },
+    "attack": {
+      "w": 368,
+      "h": 365,
+      "anchorX": 133,
+      "footY": 356
+    },
+    "hurt": {
+      "w": 351,
+      "h": 362,
+      "anchorX": 226,
+      "footY": 353
+    }
+  },
+  "cyber_outlaw_raider": {
+    "stand": {
+      "w": 323,
+      "h": 376,
+      "anchorX": 169,
+      "footY": 367
+    },
+    "windup": {
+      "w": 336,
+      "h": 374,
+      "anchorX": 205,
+      "footY": 365
+    },
+    "attack": {
+      "w": 396,
+      "h": 378,
+      "anchorX": 213,
+      "footY": 369
+    },
+    "hurt": {
+      "w": 356,
+      "h": 377,
+      "anchorX": 210,
+      "footY": 367
+    }
+  },
+  "radiant_lyre_virtuoso": {
+    "stand": {
+      "w": 254,
+      "h": 346,
+      "anchorX": 134,
+      "footY": 337
+    },
+    "windup": {
+      "w": 310,
+      "h": 362,
+      "anchorX": 159,
+      "footY": 353
+    },
+    "attack": {
+      "w": 372,
+      "h": 328,
+      "anchorX": 151,
+      "footY": 319
+    },
+    "hurt": {
+      "w": 285,
+      "h": 325,
+      "anchorX": 157,
+      "footY": 316
+    }
+  },
+  "celestial_choir_falcon": {
+    "stand": {
+      "w": 328,
+      "h": 378,
+      "anchorX": 150,
+      "footY": 369
+    },
+    "windup": {
+      "w": 349,
+      "h": 380,
+      "anchorX": 185,
+      "footY": 371
+    },
+    "attack": {
+      "w": 381,
+      "h": 360,
+      "anchorX": 192,
+      "footY": 351
+    },
+    "hurt": {
+      "w": 353,
+      "h": 359,
+      "anchorX": 180,
+      "footY": 350
+    }
+  },
+  "elder_raven_druid": {
+    "stand": {
+      "w": 287,
+      "h": 346,
+      "anchorX": 126,
+      "footY": 337
+    },
+    "windup": {
+      "w": 343,
+      "h": 368,
+      "anchorX": 158,
+      "footY": 359
+    },
+    "attack": {
+      "w": 379,
+      "h": 321,
+      "anchorX": 139,
+      "footY": 312
+    },
+    "hurt": {
+      "w": 300,
+      "h": 325,
+      "anchorX": 137,
+      "footY": 316
+    }
+  },
+  "phantom_wing_summoner": {
+    "stand": {
+      "w": 367,
+      "h": 378,
+      "anchorX": 195,
+      "footY": 369
+    },
+    "windup": {
+      "w": 369,
+      "h": 396,
+      "anchorX": 196,
+      "footY": 387
+    },
+    "attack": {
+      "w": 444,
+      "h": 380,
+      "anchorX": 194,
+      "footY": 371
+    },
+    "hurt": {
+      "w": 364,
+      "h": 380,
+      "anchorX": 174,
+      "footY": 371
+    }
+  },
+  "worldtree_archdragon": {
+    "stand": {
+      "w": 306,
+      "h": 352,
+      "anchorX": 149,
+      "footY": 343
+    },
+    "windup": {
+      "w": 342,
+      "h": 365,
+      "anchorX": 171,
+      "footY": 356
+    },
+    "attack": {
+      "w": 420,
+      "h": 353,
+      "anchorX": 170,
+      "footY": 344
+    },
+    "hurt": {
+      "w": 342,
+      "h": 353,
+      "anchorX": 149,
+      "footY": 344
+    }
+  },
+  "emerald_glade_hierophant": {
+    "stand": {
+      "w": 367,
+      "h": 378,
+      "anchorX": 197,
+      "footY": 369
+    },
+    "windup": {
+      "w": 399,
+      "h": 409,
+      "anchorX": 216,
+      "footY": 400
+    },
+    "attack": {
+      "w": 415,
+      "h": 396,
+      "anchorX": 208,
+      "footY": 387
+    },
+    "hurt": {
+      "w": 399,
+      "h": 399,
+      "anchorX": 202,
+      "footY": 390
+    }
+  },
+  "solar_overeign_dragon": {
+    "stand": {
+      "w": 323,
+      "h": 352,
+      "anchorX": 162,
+      "footY": 343
+    },
+    "windup": {
+      "w": 326,
+      "h": 365,
+      "anchorX": 164,
+      "footY": 356
+    },
+    "attack": {
+      "w": 385,
+      "h": 346,
+      "anchorX": 169,
+      "footY": 337
+    },
+    "hurt": {
+      "w": 335,
+      "h": 345,
+      "anchorX": 163,
+      "footY": 336
+    }
+  },
+  "blazing_sky_wyrm": {
+    "stand": {
+      "w": 348,
+      "h": 378,
+      "anchorX": 185,
+      "footY": 369
+    },
+    "windup": {
+      "w": 386,
+      "h": 398,
+      "anchorX": 212,
+      "footY": 389
+    },
+    "attack": {
+      "w": 397,
+      "h": 379,
+      "anchorX": 196,
+      "footY": 370
+    },
+    "hurt": {
+      "w": 380,
+      "h": 392,
+      "anchorX": 194,
+      "footY": 383
+    }
+  },
+  "moonlight_ice_archdragon": {
+    "stand": {
+      "w": 301,
+      "h": 352,
+      "anchorX": 150,
+      "footY": 343
+    },
+    "windup": {
+      "w": 335,
+      "h": 367,
+      "anchorX": 171,
+      "footY": 358
+    },
+    "attack": {
+      "w": 421,
+      "h": 354,
+      "anchorX": 169,
+      "footY": 345
+    },
+    "hurt": {
+      "w": 342,
+      "h": 354,
+      "anchorX": 147,
+      "footY": 345
+    }
+  },
+  "rime_wing_dragon_lord": {
+    "stand": {
+      "w": 346,
+      "h": 378,
+      "anchorX": 181,
+      "footY": 369
+    },
+    "windup": {
+      "w": 383,
+      "h": 390,
+      "anchorX": 209,
+      "footY": 381
+    },
+    "attack": {
+      "w": 421,
+      "h": 380,
+      "anchorX": 203,
+      "footY": 371
+    },
+    "hurt": {
+      "w": 376,
+      "h": 389,
+      "anchorX": 193,
+      "footY": 380
+    }
+  },
+  "helm_falcoknight": {
+    "stand": {
+      "w": 342,
+      "h": 378,
+      "anchorX": 166,
+      "footY": 369
+    },
+    "windup": {
+      "w": 362,
+      "h": 371,
+      "anchorX": 184,
+      "footY": 362
+    },
+    "attack": {
+      "w": 381,
+      "h": 365,
+      "anchorX": 194,
+      "footY": 356
+    },
+    "hurt": {
+      "w": 374,
+      "h": 379,
+      "anchorX": 177,
+      "footY": 370
+    }
+  },
+  "azure_wyvern_rider": {
+    "stand": {
+      "w": 381,
+      "h": 378,
+      "anchorX": 195,
+      "footY": 369
+    },
+    "windup": {
+      "w": 412,
+      "h": 408,
+      "anchorX": 217,
+      "footY": 399
+    },
+    "attack": {
+      "w": 417,
+      "h": 379,
+      "anchorX": 208,
+      "footY": 370
+    },
+    "hurt": {
+      "w": 393,
+      "h": 409,
+      "anchorX": 197,
+      "footY": 400
+    }
+  },
+  "tidewind_falcoknight": {
+    "stand": {
+      "w": 342,
+      "h": 378,
+      "anchorX": 152,
+      "footY": 369
+    },
+    "windup": {
+      "w": 362,
+      "h": 371,
+      "anchorX": 179,
+      "footY": 362
+    },
+    "attack": {
+      "w": 382,
+      "h": 363,
+      "anchorX": 184,
+      "footY": 354
+    },
+    "hurt": {
+      "w": 374,
+      "h": 379,
+      "anchorX": 183,
+      "footY": 370
+    }
+  },
+  "cascade_wyvern_knight": {
+    "stand": {
+      "w": 335,
+      "h": 378,
+      "anchorX": 167,
+      "footY": 369
+    },
+    "windup": {
+      "w": 375,
+      "h": 379,
+      "anchorX": 198,
+      "footY": 370
+    },
+    "attack": {
+      "w": 402,
+      "h": 362,
+      "anchorX": 179,
+      "footY": 353
+    },
+    "hurt": {
+      "w": 366,
+      "h": 373,
+      "anchorX": 184,
+      "footY": 364
+    }
+  },
+  "iron_forge_general": {
+    "stand": {
+      "w": 331,
+      "h": 364,
+      "anchorX": 202,
+      "footY": 355
+    },
+    "windup": {
+      "w": 383,
+      "h": 382,
+      "anchorX": 177,
+      "footY": 373
+    },
+    "attack": {
+      "w": 419,
+      "h": 372,
+      "anchorX": 180,
+      "footY": 363
+    },
+    "hurt": {
+      "w": 347,
+      "h": 371,
+      "anchorX": 183,
+      "footY": 362
+    }
+  },
+  "steam_great_knight": {
+    "stand": {
+      "w": 358,
+      "h": 378,
+      "anchorX": 171,
+      "footY": 369
+    },
+    "windup": {
+      "w": 377,
+      "h": 377,
+      "anchorX": 200,
+      "footY": 368
+    },
+    "attack": {
+      "w": 386,
+      "h": 364,
+      "anchorX": 191,
+      "footY": 355
+    },
+    "hurt": {
+      "w": 361,
+      "h": 373,
+      "anchorX": 181,
+      "footY": 364
+    }
+  },
+  "star_chart_bishop": {
+    "stand": {
+      "w": 271,
+      "h": 346,
+      "anchorX": 129,
+      "footY": 337
+    },
+    "windup": {
+      "w": 286,
+      "h": 351,
+      "anchorX": 141,
+      "footY": 342
+    },
+    "attack": {
+      "w": 357,
+      "h": 332,
+      "anchorX": 133,
+      "footY": 322
+    },
+    "hurt": {
+      "w": 286,
+      "h": 331,
+      "anchorX": 137,
+      "footY": 322
+    }
+  },
+  "oracle_sage": {
+    "stand": {
+      "w": 283,
+      "h": 346,
+      "anchorX": 129,
+      "footY": 337
+    },
+    "windup": {
+      "w": 330,
+      "h": 343,
+      "anchorX": 161,
+      "footY": 334
+    },
+    "attack": {
+      "w": 401,
+      "h": 325,
+      "anchorX": 142,
+      "footY": 316
+    },
+    "hurt": {
+      "w": 302,
+      "h": 323,
+      "anchorX": 141,
+      "footY": 314
+    }
+  },
+  "ink_wash_bishop": {
+    "stand": {
+      "w": 234,
+      "h": 346,
+      "anchorX": 114,
+      "footY": 337
+    },
+    "windup": {
+      "w": 294,
+      "h": 371,
+      "anchorX": 156,
+      "footY": 362
+    },
+    "attack": {
+      "w": 365,
+      "h": 332,
+      "anchorX": 140,
+      "footY": 323
+    },
+    "hurt": {
+      "w": 301,
+      "h": 329,
+      "anchorX": 153,
+      "footY": 320
+    }
+  },
+  "brush_valkyrie": {
+    "stand": {
+      "w": 318,
+      "h": 378,
+      "anchorX": 157,
+      "footY": 369
+    },
+    "windup": {
+      "w": 329,
+      "h": 403,
+      "anchorX": 167,
+      "footY": 394
+    },
+    "attack": {
+      "w": 402,
+      "h": 373,
+      "anchorX": 219,
+      "footY": 364
+    },
+    "hurt": {
+      "w": 358,
+      "h": 368,
+      "anchorX": 189,
+      "footY": 359
+    }
+  },
+  "market_rogue": {
+    "stand": {
+      "w": 232,
+      "h": 344,
+      "anchorX": 109,
+      "footY": 335
+    },
+    "windup": {
+      "w": 327,
+      "h": 321,
+      "anchorX": 178,
+      "footY": 312
+    },
+    "attack": {
+      "w": 341,
+      "h": 320,
+      "anchorX": 130,
+      "footY": 311
+    },
+    "hurt": {
+      "w": 289,
+      "h": 332,
+      "anchorX": 131,
+      "footY": 322
+    }
+  },
+  "hub_assassin": {
+    "stand": {
+      "w": 230,
+      "h": 344,
+      "anchorX": 114,
+      "footY": 335
+    },
+    "windup": {
+      "w": 325,
+      "h": 320,
+      "anchorX": 165,
+      "footY": 311
+    },
+    "attack": {
+      "w": 375,
+      "h": 320,
+      "anchorX": 178,
+      "footY": 311
+    },
+    "hurt": {
+      "w": 290,
+      "h": 331,
+      "anchorX": 125,
+      "footY": 322
+    }
+  },
+  "pivot_sage": {
+    "stand": {
+      "w": 287,
+      "h": 346,
+      "anchorX": 150,
+      "footY": 337
+    },
+    "windup": {
+      "w": 317,
+      "h": 359,
+      "anchorX": 134,
+      "footY": 350
+    },
+    "attack": {
+      "w": 425,
+      "h": 344,
+      "anchorX": 147,
+      "footY": 335
+    },
+    "hurt": {
+      "w": 321,
+      "h": 328,
+      "anchorX": 165,
+      "footY": 319
+    }
+  },
+  "violet_mage_knight": {
+    "stand": {
+      "w": 345,
+      "h": 378,
+      "anchorX": 164,
+      "footY": 369
+    },
+    "windup": {
+      "w": 357,
+      "h": 396,
+      "anchorX": 191,
+      "footY": 387
+    },
+    "attack": {
+      "w": 418,
+      "h": 389,
+      "anchorX": 202,
+      "footY": 380
+    },
+    "hurt": {
+      "w": 359,
+      "h": 390,
+      "anchorX": 178,
+      "footY": 381
+    }
+  },
+  "skyframe_wyvern_lord": {
+    "stand": {
+      "w": 359,
+      "h": 378,
+      "anchorX": 176,
+      "footY": 369
+    },
+    "windup": {
+      "w": 394,
+      "h": 411,
+      "anchorX": 210,
+      "footY": 402
+    },
+    "attack": {
+      "w": 412,
+      "h": 390,
+      "anchorX": 210,
+      "footY": 381
+    },
+    "hurt": {
+      "w": 389,
+      "h": 407,
+      "anchorX": 194,
+      "footY": 398
+    }
+  },
+  "aurora_wyvern_knight": {
+    "stand": {
+      "w": 337,
+      "h": 378,
+      "anchorX": 167,
+      "footY": 369
+    },
+    "windup": {
+      "w": 388,
+      "h": 379,
+      "anchorX": 203,
+      "footY": 370
+    },
+    "attack": {
+      "w": 403,
+      "h": 362,
+      "anchorX": 185,
+      "footY": 353
+    },
+    "hurt": {
+      "w": 379,
+      "h": 378,
+      "anchorX": 200,
+      "footY": 369
+    }
+  },
+  "canvas_archsage": {
+    "stand": {
+      "w": 277,
+      "h": 346,
+      "anchorX": 128,
+      "footY": 337
+    },
+    "windup": {
+      "w": 296,
+      "h": 362,
+      "anchorX": 145,
+      "footY": 353
+    },
+    "attack": {
+      "w": 375,
+      "h": 343,
+      "anchorX": 142,
+      "footY": 334
+    },
+    "hurt": {
+      "w": 289,
+      "h": 342,
+      "anchorX": 138,
+      "footY": 333
+    }
+  },
+  "sailwing_painter": {
+    "stand": {
+      "w": 324,
+      "h": 378,
+      "anchorX": 169,
+      "footY": 369
+    },
+    "windup": {
+      "w": 343,
+      "h": 399,
+      "anchorX": 177,
+      "footY": 390
+    },
+    "attack": {
+      "w": 431,
+      "h": 375,
+      "anchorX": 184,
+      "footY": 366
+    },
+    "hurt": {
+      "w": 347,
+      "h": 396,
+      "anchorX": 185,
+      "footY": 387
+    }
+  },
+  "diffusion_druid": {
+    "stand": {
+      "w": 277,
+      "h": 346,
+      "anchorX": 127,
+      "footY": 337
+    },
+    "windup": {
+      "w": 327,
+      "h": 368,
+      "anchorX": 155,
+      "footY": 359
+    },
+    "attack": {
+      "w": 384,
+      "h": 312,
+      "anchorX": 153,
+      "footY": 303
+    },
+    "hurt": {
+      "w": 275,
+      "h": 312,
+      "anchorX": 138,
+      "footY": 303
+    }
+  },
+  "alchemy_summoner": {
+    "stand": {
+      "w": 289,
+      "h": 346,
+      "anchorX": 141,
+      "footY": 337
+    },
+    "windup": {
+      "w": 322,
+      "h": 346,
+      "anchorX": 164,
+      "footY": 337
+    },
+    "attack": {
+      "w": 391,
+      "h": 328,
+      "anchorX": 145,
+      "footY": 319
+    },
+    "hurt": {
+      "w": 304,
+      "h": 327,
+      "anchorX": 140,
+      "footY": 318
+    }
+  },
+  "jade_wyvern_lord": {
+    "stand": {
+      "w": 330,
+      "h": 378,
+      "anchorX": 171,
+      "footY": 369
+    },
+    "windup": {
+      "w": 366,
+      "h": 379,
+      "anchorX": 200,
+      "footY": 370
+    },
+    "attack": {
+      "w": 377,
+      "h": 366,
+      "anchorX": 187,
+      "footY": 357
+    },
+    "hurt": {
+      "w": 360,
+      "h": 377,
+      "anchorX": 182,
+      "footY": 368
+    }
+  },
+  "phoenix_falcoknight": {
+    "stand": {
+      "w": 339,
+      "h": 378,
+      "anchorX": 165,
+      "footY": 369
+    },
+    "windup": {
+      "w": 360,
+      "h": 365,
+      "anchorX": 183,
+      "footY": 356
+    },
+    "attack": {
+      "w": 379,
+      "h": 357,
+      "anchorX": 192,
+      "footY": 348
+    },
+    "hurt": {
+      "w": 373,
+      "h": 374,
+      "anchorX": 182,
+      "footY": 365
+    }
+  },
+  "neon_swordmaster": {
+    "stand": {
+      "w": 244,
+      "h": 346,
+      "anchorX": 125,
+      "footY": 337
+    },
+    "windup": {
+      "w": 319,
+      "h": 306,
+      "anchorX": 154,
+      "footY": 297
+    },
+    "attack": {
+      "w": 359,
+      "h": 290,
+      "anchorX": 156,
+      "footY": 281
+    },
+    "hurt": {
+      "w": 302,
+      "h": 295,
+      "anchorX": 155,
+      "footY": 286
+    }
+  },
+  "montage_assassin": {
+    "stand": {
+      "w": 307,
+      "h": 344,
+      "anchorX": 151,
+      "footY": 335
+    },
+    "windup": {
+      "w": 330,
+      "h": 279,
+      "anchorX": 182,
+      "footY": 270
+    },
+    "attack": {
+      "w": 383,
+      "h": 316,
+      "anchorX": 181,
+      "footY": 307
+    },
+    "hurt": {
+      "w": 262,
+      "h": 336,
+      "anchorX": 157,
+      "footY": 327
+    }
+  },
+  "crystal_architect_bishop": {
+    "stand": {
+      "w": 252,
+      "h": 346,
+      "anchorX": 119,
+      "footY": 337
+    },
+    "windup": {
+      "w": 279,
+      "h": 353,
+      "anchorX": 143,
+      "footY": 344
+    },
+    "attack": {
+      "w": 365,
+      "h": 331,
+      "anchorX": 136,
+      "footY": 322
+    },
+    "hurt": {
+      "w": 286,
+      "h": 327,
+      "anchorX": 131,
+      "footY": 318
+    }
+  },
+  "prism_sage": {
+    "stand": {
+      "w": 296,
+      "h": 346,
+      "anchorX": 148,
+      "footY": 337
+    },
+    "windup": {
+      "w": 342,
+      "h": 342,
+      "anchorX": 157,
+      "footY": 333
+    },
+    "attack": {
+      "w": 419,
+      "h": 324,
+      "anchorX": 144,
+      "footY": 315
+    },
+    "hurt": {
+      "w": 316,
+      "h": 327,
+      "anchorX": 137,
+      "footY": 318
+    }
+  },
+  "prism_sniper": {
+    "stand": {
+      "w": 272,
+      "h": 346,
+      "anchorX": 123,
+      "footY": 337
+    },
+    "windup": {
+      "w": 324,
+      "h": 369,
+      "anchorX": 132,
+      "footY": 360
+    },
+    "attack": {
+      "w": 352,
+      "h": 344,
+      "anchorX": 144,
+      "footY": 335
+    },
+    "hurt": {
+      "w": 293,
+      "h": 328,
+      "anchorX": 139,
+      "footY": 319
+    }
+  },
+  "blackforest_ranger": {
+    "stand": {
+      "w": 325,
+      "h": 378,
+      "anchorX": 153,
+      "footY": 369
+    },
+    "windup": {
+      "w": 339,
+      "h": 374,
+      "anchorX": 175,
+      "footY": 365
+    },
+    "attack": {
+      "w": 386,
+      "h": 385,
+      "anchorX": 194,
+      "footY": 376
+    },
+    "hurt": {
+      "w": 358,
+      "h": 377,
+      "anchorX": 186,
+      "footY": 368
+    }
+  },
+  "grand_arbiter": {
+    "stand": {
+      "w": 268,
+      "h": 346,
+      "anchorX": 130,
+      "footY": 337
+    },
+    "windup": {
+      "w": 311,
+      "h": 368,
+      "anchorX": 171,
+      "footY": 359
+    },
+    "attack": {
+      "w": 378,
+      "h": 332,
+      "anchorX": 142,
+      "footY": 323
+    },
+    "hurt": {
+      "w": 293,
+      "h": 327,
+      "anchorX": 135,
+      "footY": 318
+    }
+  },
+  "scales_seraph": {
+    "stand": {
+      "w": 308,
+      "h": 358,
+      "anchorX": 154,
+      "footY": 349
+    },
+    "windup": {
+      "w": 360,
+      "h": 357,
+      "anchorX": 183,
+      "footY": 348
+    },
+    "attack": {
+      "w": 396,
+      "h": 354,
+      "anchorX": 182,
+      "footY": 345
+    },
+    "hurt": {
+      "w": 322,
+      "h": 345,
+      "anchorX": 167,
+      "footY": 336
+    }
+  },
+  "eclipse_empress": {
+    "stand": {
+      "w": 284,
+      "h": 352,
+      "anchorX": 136,
+      "footY": 343
+    },
+    "windup": {
+      "w": 338,
+      "h": 349,
+      "anchorX": 167,
+      "footY": 340
+    },
+    "attack": {
+      "w": 377,
+      "h": 340,
+      "anchorX": 140,
+      "footY": 331
+    },
+    "hurt": {
+      "w": 289,
+      "h": 340,
+      "anchorX": 128,
+      "footY": 331
+    }
+  },
+  "void_seraph": {
+    "stand": {
+      "w": 359,
+      "h": 358,
+      "anchorX": 180,
+      "footY": 349
+    },
+    "windup": {
+      "w": 347,
+      "h": 355,
+      "anchorX": 177,
+      "footY": 346
+    },
+    "attack": {
+      "w": 409,
+      "h": 354,
+      "anchorX": 177,
+      "footY": 345
+    },
+    "hurt": {
+      "w": 315,
+      "h": 351,
+      "anchorX": 144,
+      "footY": 342
+    }
+  },
+  "nox_wyvern": {
+    "stand": {
+      "w": 411,
+      "h": 374,
+      "anchorX": 205,
+      "footY": 365
+    },
+    "windup": {
+      "w": 399,
+      "h": 393,
+      "anchorX": 226,
+      "footY": 384
+    },
+    "attack": {
+      "w": 422,
+      "h": 371,
+      "anchorX": 171,
+      "footY": 362
+    },
+    "hurt": {
+      "w": 357,
+      "h": 372,
+      "anchorX": 172,
+      "footY": 363
+    }
+  },
+  "crawler_axe_knight": {
+    "stand": {
+      "w": 294,
+      "h": 364,
+      "anchorX": 148,
+      "footY": 355
+    },
+    "windup": {
+      "w": 330,
+      "h": 365,
+      "anchorX": 197,
+      "footY": 356
+    },
+    "attack": {
+      "w": 396,
+      "h": 367,
+      "anchorX": 218,
+      "footY": 358
+    },
+    "hurt": {
+      "w": 369,
+      "h": 363,
+      "anchorX": 222,
+      "footY": 354
+    }
+  },
+  "infantry_lancer": {
+    "stand": {
+      "w": 325,
+      "h": 336,
+      "anchorX": 142,
+      "footY": 327
+    },
+    "windup": {
+      "w": 347,
+      "h": 334,
+      "anchorX": 153,
+      "footY": 325
+    },
+    "attack": {
+      "w": 376,
+      "h": 322,
+      "anchorX": 146,
+      "footY": 313
+    },
+    "hurt": {
+      "w": 296,
+      "h": 344,
+      "anchorX": 129,
+      "footY": 335
+    }
+  },
+  "crawler_pugilist": {
+    "stand": {
+      "w": 220,
+      "h": 336,
+      "anchorX": 106,
+      "footY": 327
+    },
+    "windup": {
+      "w": 280,
+      "h": 336,
+      "anchorX": 122,
+      "footY": 327
+    },
+    "attack": {
+      "w": 299,
+      "h": 335,
+      "anchorX": 133,
+      "footY": 326
+    },
+    "hurt": {
+      "w": 208,
+      "h": 336,
+      "anchorX": 106,
+      "footY": 327
+    }
+  }
+}
