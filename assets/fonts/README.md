@@ -23,9 +23,8 @@ need. The `.woff2` files are release assets: never regenerate or overwrite them 
 
 ## Coverage
 
-`FE Serif SC`, `FE GBA Pixel`, the three `FE Engage Sans` files and both `FE WenKai` files are subset to every character found in the repository's
-`.js / .mjs / .html / .css / .md` sources **plus** the 3,755 GB2312 level-1 common hanzi, so new
-dialogue written with everyday characters keeps rendering in the vendored faces.
+`FE Serif SC`, the three `FE Engage Sans` files and both `FE WenKai` files are subset to every character found in the repository's
+`.js / .mjs / .html / .css / .md` sources (plus `assets/i18n/{en,ja}.json`), **all 6,763 GB2312 Level-1 + Level-2 hanzi**, **all 8,105 General Standard Chinese Characters (`通用规范汉字表` 2013 / `kTGHZ2013`)**, and every previously shipped glyph (`8,699` CJK / `9,500–9,508` total per face). `FE GBA Pixel` (`fe-gba-pixel-sc.woff2`) carries every glyph upstream Fusion Pixel 12px `zh_hans` contains in that inventory (`8,570` CJK / `9,219` total; falls back to `FE Serif SC` for the remaining 292 ultra-rare/Ext-A glyphs).
 
 ## Which face where (the Phase 7 type order)
 

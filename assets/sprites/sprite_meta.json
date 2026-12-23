@@ -53,28 +53,28 @@
   },
   "claude": {
     "stand": {
-      "w": 198,
-      "h": 336,
-      "anchorX": 93,
-      "footY": 327
+      "w": 218,
+      "h": 330,
+      "anchorX": 103,
+      "footY": 321
     },
     "windup": {
-      "w": 274,
-      "h": 333,
-      "anchorX": 139,
-      "footY": 324
+      "w": 265,
+      "h": 327,
+      "anchorX": 122,
+      "footY": 318
     },
     "attack": {
-      "w": 271,
-      "h": 317,
-      "anchorX": 117,
-      "footY": 308
+      "w": 288,
+      "h": 333,
+      "anchorX": 120,
+      "footY": 324
     },
     "hurt": {
-      "w": 247,
-      "h": 310,
-      "anchorX": 133,
-      "footY": 301
+      "w": 231,
+      "h": 324,
+      "anchorX": 122,
+      "footY": 315
     }
   },
   "claude_engage": {
@@ -157,54 +157,54 @@
   },
   "grok": {
     "stand": {
-      "w": 278,
-      "h": 336,
-      "anchorX": 136,
-      "footY": 327
+      "w": 316,
+      "h": 382,
+      "anchorX": 149,
+      "footY": 373
     },
     "windup": {
-      "w": 297,
-      "h": 328,
-      "anchorX": 134,
-      "footY": 319
+      "w": 337,
+      "h": 373,
+      "anchorX": 148,
+      "footY": 364
     },
     "attack": {
-      "w": 330,
-      "h": 291,
-      "anchorX": 132,
-      "footY": 282
+      "w": 375,
+      "h": 331,
+      "anchorX": 199,
+      "footY": 322
     },
     "hurt": {
-      "w": 312,
-      "h": 312,
-      "anchorX": 156,
-      "footY": 303
+      "w": 355,
+      "h": 355,
+      "anchorX": 202,
+      "footY": 346
     }
   },
   "grok_engage": {
     "stand": {
-      "w": 267,
-      "h": 336,
-      "anchorX": 125,
-      "footY": 327
+      "w": 303,
+      "h": 382,
+      "anchorX": 138,
+      "footY": 373
     },
     "windup": {
-      "w": 296,
-      "h": 328,
-      "anchorX": 137,
-      "footY": 319
+      "w": 336,
+      "h": 373,
+      "anchorX": 153,
+      "footY": 364
     },
     "attack": {
-      "w": 329,
-      "h": 301,
-      "anchorX": 118,
-      "footY": 292
+      "w": 374,
+      "h": 342,
+      "anchorX": 177,
+      "footY": 333
     },
     "hurt": {
-      "w": 312,
-      "h": 311,
-      "anchorX": 154,
-      "footY": 302
+      "w": 355,
+      "h": 353,
+      "anchorX": 194,
+      "footY": 344
     }
   },
   "llama": {
@@ -627,52 +627,52 @@
     "stand": {
       "w": 310,
       "h": 376,
-      "anchorX": 162,
+      "anchorX": 176,
       "footY": 367
     },
     "windup": {
-      "w": 356,
-      "h": 309,
-      "anchorX": 202,
-      "footY": 300
+      "w": 400,
+      "h": 323,
+      "anchorX": 177,
+      "footY": 314
     },
     "attack": {
-      "w": 412,
-      "h": 329,
-      "anchorX": 198,
-      "footY": 320
+      "w": 400,
+      "h": 335,
+      "anchorX": 183,
+      "footY": 326
     },
     "hurt": {
-      "w": 332,
-      "h": 331,
-      "anchorX": 180,
-      "footY": 322
+      "w": 403,
+      "h": 347,
+      "anchorX": 215,
+      "footY": 338
     }
   },
   "grok_berserker": {
     "stand": {
-      "w": 316,
-      "h": 352,
-      "anchorX": 157,
-      "footY": 343
+      "w": 348,
+      "h": 388,
+      "anchorX": 166,
+      "footY": 379
     },
     "windup": {
-      "w": 288,
-      "h": 352,
-      "anchorX": 171,
-      "footY": 343
+      "w": 317,
+      "h": 388,
+      "anchorX": 179,
+      "footY": 379
     },
     "attack": {
-      "w": 344,
-      "h": 358,
-      "anchorX": 153,
-      "footY": 349
+      "w": 379,
+      "h": 395,
+      "anchorX": 146,
+      "footY": 386
     },
     "hurt": {
-      "w": 338,
-      "h": 336,
-      "anchorX": 160,
-      "footY": 327
+      "w": 372,
+      "h": 370,
+      "anchorX": 163,
+      "footY": 361
     }
   },
   "llama_sniper": {
@@ -963,28 +963,28 @@
   },
   "cursor": {
     "stand": {
-      "w": 263,
-      "h": 336,
-      "anchorX": 130,
-      "footY": 327
+      "w": 257,
+      "h": 328,
+      "anchorX": 127,
+      "footY": 319
     },
     "windup": {
-      "w": 306,
-      "h": 277,
-      "anchorX": 167,
-      "footY": 268
+      "w": 299,
+      "h": 270,
+      "anchorX": 152,
+      "footY": 261
     },
     "attack": {
-      "w": 339,
-      "h": 320,
-      "anchorX": 142,
-      "footY": 311
+      "w": 330,
+      "h": 312,
+      "anchorX": 123,
+      "footY": 303
     },
     "hurt": {
-      "w": 211,
-      "h": 322,
-      "anchorX": 90,
-      "footY": 313
+      "w": 206,
+      "h": 314,
+      "anchorX": 109,
+      "footY": 305
     }
   },
   "scarlet_scarf_general": {
@@ -1249,28 +1249,28 @@
   },
   "blink_cursor_assassin": {
     "stand": {
-      "w": 288,
-      "h": 342,
-      "anchorX": 144,
-      "footY": 333
+      "w": 278,
+      "h": 328,
+      "anchorX": 127,
+      "footY": 319
     },
     "windup": {
-      "w": 292,
-      "h": 322,
-      "anchorX": 183,
-      "footY": 313
+      "w": 270,
+      "h": 321,
+      "anchorX": 150,
+      "footY": 312
     },
     "attack": {
-      "w": 371,
-      "h": 336,
-      "anchorX": 169,
-      "footY": 327
+      "w": 313,
+      "h": 326,
+      "anchorX": 135,
+      "footY": 317
     },
     "hurt": {
-      "w": 258,
-      "h": 332,
-      "anchorX": 142,
-      "footY": 323
+      "w": 265,
+      "h": 329,
+      "anchorX": 131,
+      "footY": 320
     }
   },
   "master_treasure_rogue": {
@@ -1457,28 +1457,28 @@
   },
   "cursor_engage": {
     "stand": {
-      "w": 298,
-      "h": 336,
+      "w": 300,
+      "h": 338,
       "anchorX": 155,
-      "footY": 327
+      "footY": 329
     },
     "windup": {
-      "w": 309,
-      "h": 315,
-      "anchorX": 172,
-      "footY": 306
+      "w": 310,
+      "h": 317,
+      "anchorX": 151,
+      "footY": 308
     },
     "attack": {
-      "w": 387,
-      "h": 331,
-      "anchorX": 163,
-      "footY": 322
+      "w": 388,
+      "h": 333,
+      "anchorX": 150,
+      "footY": 324
     },
     "hurt": {
-      "w": 315,
-      "h": 326,
-      "anchorX": 153,
-      "footY": 317
+      "w": 317,
+      "h": 328,
+      "anchorX": 144,
+      "footY": 319
     }
   },
   "xiaofeiyu": {
@@ -1509,28 +1509,28 @@
   },
   "opencode": {
     "stand": {
-      "w": 227,
-      "h": 344,
-      "anchorX": 111,
-      "footY": 335
+      "w": 248,
+      "h": 378,
+      "anchorX": 120,
+      "footY": 369
     },
     "windup": {
-      "w": 264,
-      "h": 339,
-      "anchorX": 95,
-      "footY": 330
+      "w": 289,
+      "h": 372,
+      "anchorX": 107,
+      "footY": 363
     },
     "attack": {
-      "w": 305,
-      "h": 330,
-      "anchorX": 102,
-      "footY": 321
+      "w": 334,
+      "h": 363,
+      "anchorX": 113,
+      "footY": 354
     },
     "hurt": {
-      "w": 248,
-      "h": 331,
-      "anchorX": 99,
-      "footY": 322
+      "w": 272,
+      "h": 364,
+      "anchorX": 110,
+      "footY": 355
     }
   },
   "suno": {
@@ -1717,28 +1717,28 @@
   },
   "devin": {
     "stand": {
-      "w": 344,
-      "h": 366,
-      "anchorX": 205,
-      "footY": 357
+      "w": 310,
+      "h": 330,
+      "anchorX": 182,
+      "footY": 321
     },
     "windup": {
-      "w": 346,
-      "h": 375,
-      "anchorX": 218,
-      "footY": 366
+      "w": 312,
+      "h": 338,
+      "anchorX": 189,
+      "footY": 329
     },
     "attack": {
-      "w": 386,
-      "h": 334,
-      "anchorX": 219,
-      "footY": 325
+      "w": 347,
+      "h": 301,
+      "anchorX": 175,
+      "footY": 292
     },
     "hurt": {
-      "w": 361,
-      "h": 356,
-      "anchorX": 205,
-      "footY": 347
+      "w": 325,
+      "h": 320,
+      "anchorX": 185,
+      "footY": 311
     }
   },
   "perplexity": {
@@ -1899,28 +1899,28 @@
   },
   "sd": {
     "stand": {
-      "w": 257,
-      "h": 342,
-      "anchorX": 122,
-      "footY": 333
+      "w": 249,
+      "h": 330,
+      "anchorX": 119,
+      "footY": 321
     },
     "windup": {
-      "w": 307,
-      "h": 343,
-      "anchorX": 160,
-      "footY": 334
+      "w": 266,
+      "h": 331,
+      "anchorX": 129,
+      "footY": 322
     },
     "attack": {
-      "w": 358,
-      "h": 332,
-      "anchorX": 116,
-      "footY": 323
+      "w": 312,
+      "h": 328,
+      "anchorX": 130,
+      "footY": 319
     },
     "hurt": {
-      "w": 261,
-      "h": 336,
-      "anchorX": 110,
-      "footY": 327
+      "w": 255,
+      "h": 327,
+      "anchorX": 127,
+      "footY": 318
     }
   },
   "kling": {
@@ -1951,28 +1951,28 @@
   },
   "runway": {
     "stand": {
-      "w": 248,
-      "h": 342,
-      "anchorX": 121,
-      "footY": 333
+      "w": 239,
+      "h": 328,
+      "anchorX": 117,
+      "footY": 319
     },
     "windup": {
-      "w": 302,
-      "h": 315,
-      "anchorX": 197,
-      "footY": 306
+      "w": 273,
+      "h": 320,
+      "anchorX": 136,
+      "footY": 311
     },
     "attack": {
-      "w": 353,
+      "w": 327,
       "h": 320,
-      "anchorX": 188,
+      "anchorX": 149,
       "footY": 311
     },
     "hurt": {
-      "w": 333,
-      "h": 317,
-      "anchorX": 170,
-      "footY": 308
+      "w": 271,
+      "h": 335,
+      "anchorX": 131,
+      "footY": 326
     }
   },
   "v0": {
@@ -2003,28 +2003,28 @@
   },
   "flux": {
     "stand": {
-      "w": 271,
-      "h": 344,
-      "anchorX": 106,
-      "footY": 335
+      "w": 301,
+      "h": 382,
+      "anchorX": 127,
+      "footY": 373
     },
     "windup": {
-      "w": 304,
-      "h": 360,
-      "anchorX": 120,
-      "footY": 351
+      "w": 336,
+      "h": 400,
+      "anchorX": 140,
+      "footY": 391
     },
     "attack": {
-      "w": 374,
-      "h": 344,
-      "anchorX": 159,
-      "footY": 335
+      "w": 414,
+      "h": 382,
+      "anchorX": 167,
+      "footY": 373
     },
     "hurt": {
-      "w": 280,
-      "h": 338,
-      "anchorX": 125,
-      "footY": 329
+      "w": 311,
+      "h": 375,
+      "anchorX": 135,
+      "footY": 366
     }
   },
   "fable52_ally": {
@@ -2055,28 +2055,28 @@
   },
   "null_archon_ally": {
     "stand": {
-      "w": 249,
-      "h": 370,
-      "anchorX": 128,
-      "footY": 361
+      "w": 278,
+      "h": 364,
+      "anchorX": 138,
+      "footY": 355
     },
     "windup": {
-      "w": 326,
-      "h": 370,
+      "w": 313,
+      "h": 364,
       "anchorX": 160,
-      "footY": 361
+      "footY": 355
     },
     "attack": {
-      "w": 346,
-      "h": 373,
-      "anchorX": 123,
-      "footY": 364
+      "w": 383,
+      "h": 364,
+      "anchorX": 186,
+      "footY": 355
     },
     "hurt": {
-      "w": 277,
-      "h": 368,
-      "anchorX": 144,
-      "footY": 359
+      "w": 308,
+      "h": 363,
+      "anchorX": 165,
+      "footY": 354
     }
   },
   "xiaofeiyu_engage": {
@@ -2107,28 +2107,28 @@
   },
   "opencode_engage": {
     "stand": {
-      "w": 284,
-      "h": 344,
-      "anchorX": 120,
-      "footY": 335
+      "w": 317,
+      "h": 384,
+      "anchorX": 132,
+      "footY": 375
     },
     "windup": {
-      "w": 305,
-      "h": 341,
-      "anchorX": 138,
-      "footY": 332
+      "w": 338,
+      "h": 380,
+      "anchorX": 148,
+      "footY": 371
     },
     "attack": {
-      "w": 372,
-      "h": 338,
-      "anchorX": 141,
-      "footY": 329
+      "w": 414,
+      "h": 376,
+      "anchorX": 153,
+      "footY": 367
     },
     "hurt": {
-      "w": 307,
-      "h": 338,
-      "anchorX": 138,
-      "footY": 329
+      "w": 342,
+      "h": 376,
+      "anchorX": 146,
+      "footY": 367
     }
   },
   "suno_engage": {
@@ -2315,28 +2315,28 @@
   },
   "devin_engage": {
     "stand": {
-      "w": 342,
-      "h": 366,
-      "anchorX": 193,
-      "footY": 357
+      "w": 320,
+      "h": 342,
+      "anchorX": 174,
+      "footY": 333
     },
     "windup": {
-      "w": 333,
-      "h": 361,
-      "anchorX": 201,
-      "footY": 352
+      "w": 311,
+      "h": 337,
+      "anchorX": 183,
+      "footY": 328
     },
     "attack": {
-      "w": 373,
-      "h": 346,
-      "anchorX": 192,
-      "footY": 337
+      "w": 348,
+      "h": 323,
+      "anchorX": 173,
+      "footY": 314
     },
     "hurt": {
-      "w": 347,
-      "h": 349,
-      "anchorX": 193,
-      "footY": 340
+      "w": 324,
+      "h": 325,
+      "anchorX": 175,
+      "footY": 316
     }
   },
   "perplexity_engage": {
@@ -2497,28 +2497,28 @@
   },
   "sd_engage": {
     "stand": {
-      "w": 289,
-      "h": 342,
-      "anchorX": 152,
-      "footY": 333
+      "w": 310,
+      "h": 366,
+      "anchorX": 162,
+      "footY": 357
     },
     "windup": {
-      "w": 299,
-      "h": 341,
-      "anchorX": 161,
-      "footY": 332
+      "w": 321,
+      "h": 366,
+      "anchorX": 169,
+      "footY": 357
     },
     "attack": {
-      "w": 362,
-      "h": 333,
-      "anchorX": 164,
-      "footY": 324
+      "w": 389,
+      "h": 357,
+      "anchorX": 163,
+      "footY": 348
     },
     "hurt": {
-      "w": 283,
-      "h": 335,
-      "anchorX": 138,
-      "footY": 326
+      "w": 304,
+      "h": 360,
+      "anchorX": 148,
+      "footY": 351
     }
   },
   "kling_engage": {
@@ -2549,28 +2549,28 @@
   },
   "runway_engage": {
     "stand": {
-      "w": 257,
-      "h": 342,
-      "anchorX": 125,
-      "footY": 333
+      "w": 268,
+      "h": 358,
+      "anchorX": 130,
+      "footY": 349
     },
     "windup": {
-      "w": 285,
-      "h": 313,
-      "anchorX": 160,
-      "footY": 304
+      "w": 297,
+      "h": 328,
+      "anchorX": 158,
+      "footY": 319
     },
     "attack": {
-      "w": 332,
-      "h": 333,
-      "anchorX": 181,
-      "footY": 324
+      "w": 348,
+      "h": 349,
+      "anchorX": 164,
+      "footY": 340
     },
     "hurt": {
-      "w": 291,
-      "h": 336,
-      "anchorX": 145,
-      "footY": 327
+      "w": 304,
+      "h": 352,
+      "anchorX": 152,
+      "footY": 343
     }
   },
   "v0_engage": {
@@ -2601,28 +2601,28 @@
   },
   "flux_engage": {
     "stand": {
-      "w": 284,
-      "h": 344,
-      "anchorX": 130,
-      "footY": 335
+      "w": 321,
+      "h": 388,
+      "anchorX": 157,
+      "footY": 379
     },
     "windup": {
-      "w": 305,
-      "h": 336,
-      "anchorX": 135,
-      "footY": 326
+      "w": 342,
+      "h": 379,
+      "anchorX": 158,
+      "footY": 370
     },
     "attack": {
-      "w": 345,
-      "h": 330,
-      "anchorX": 146,
-      "footY": 321
+      "w": 389,
+      "h": 373,
+      "anchorX": 158,
+      "footY": 364
     },
     "hurt": {
-      "w": 267,
-      "h": 330,
-      "anchorX": 121,
-      "footY": 321
+      "w": 300,
+      "h": 373,
+      "anchorX": 137,
+      "footY": 364
     }
   },
   "fable52_ally_engage": {
@@ -3095,28 +3095,28 @@
   },
   "ballista_commandant": {
     "stand": {
-      "w": 269,
-      "h": 364,
-      "anchorX": 134,
-      "footY": 355
+      "w": 228,
+      "h": 332,
+      "anchorX": 118,
+      "footY": 323
     },
     "windup": {
-      "w": 325,
-      "h": 358,
-      "anchorX": 128,
-      "footY": 349
+      "w": 264,
+      "h": 328,
+      "anchorX": 121,
+      "footY": 319
     },
     "attack": {
-      "w": 368,
-      "h": 365,
-      "anchorX": 133,
-      "footY": 356
+      "w": 284,
+      "h": 329,
+      "anchorX": 115,
+      "footY": 320
     },
     "hurt": {
-      "w": 351,
-      "h": 362,
-      "anchorX": 226,
-      "footY": 353
+      "w": 251,
+      "h": 323,
+      "anchorX": 150,
+      "footY": 314
     }
   },
   "cyber_outlaw_raider": {
@@ -3147,28 +3147,28 @@
   },
   "radiant_lyre_virtuoso": {
     "stand": {
-      "w": 254,
-      "h": 346,
-      "anchorX": 134,
-      "footY": 337
+      "w": 228,
+      "h": 332,
+      "anchorX": 114,
+      "footY": 323
     },
     "windup": {
-      "w": 310,
-      "h": 362,
-      "anchorX": 159,
-      "footY": 353
+      "w": 242,
+      "h": 326,
+      "anchorX": 119,
+      "footY": 317
     },
     "attack": {
-      "w": 372,
-      "h": 328,
-      "anchorX": 151,
-      "footY": 319
+      "w": 247,
+      "h": 325,
+      "anchorX": 120,
+      "footY": 316
     },
     "hurt": {
-      "w": 285,
-      "h": 325,
-      "anchorX": 157,
-      "footY": 316
+      "w": 264,
+      "h": 323,
+      "anchorX": 140,
+      "footY": 314
     }
   },
   "celestial_choir_falcon": {
@@ -3199,54 +3199,54 @@
   },
   "elder_raven_druid": {
     "stand": {
-      "w": 287,
-      "h": 346,
-      "anchorX": 126,
-      "footY": 337
+      "w": 251,
+      "h": 334,
+      "anchorX": 118,
+      "footY": 325
     },
     "windup": {
-      "w": 343,
-      "h": 368,
-      "anchorX": 158,
-      "footY": 359
-    },
-    "attack": {
-      "w": 379,
+      "w": 284,
       "h": 321,
-      "anchorX": 139,
+      "anchorX": 142,
       "footY": 312
     },
+    "attack": {
+      "w": 322,
+      "h": 327,
+      "anchorX": 139,
+      "footY": 318
+    },
     "hurt": {
-      "w": 300,
-      "h": 325,
-      "anchorX": 137,
-      "footY": 316
+      "w": 271,
+      "h": 317,
+      "anchorX": 133,
+      "footY": 308
     }
   },
   "phantom_wing_summoner": {
     "stand": {
-      "w": 367,
-      "h": 378,
-      "anchorX": 195,
-      "footY": 369
+      "w": 312,
+      "h": 376,
+      "anchorX": 149,
+      "footY": 367
     },
     "windup": {
-      "w": 369,
-      "h": 396,
-      "anchorX": 196,
-      "footY": 387
+      "w": 349,
+      "h": 364,
+      "anchorX": 176,
+      "footY": 355
     },
     "attack": {
-      "w": 444,
-      "h": 380,
-      "anchorX": 194,
-      "footY": 371
+      "w": 393,
+      "h": 370,
+      "anchorX": 182,
+      "footY": 361
     },
     "hurt": {
-      "w": 364,
-      "h": 380,
-      "anchorX": 174,
-      "footY": 371
+      "w": 307,
+      "h": 374,
+      "anchorX": 143,
+      "footY": 365
     }
   },
   "worldtree_archdragon": {
@@ -3511,28 +3511,28 @@
   },
   "iron_forge_general": {
     "stand": {
-      "w": 331,
-      "h": 364,
-      "anchorX": 202,
-      "footY": 355
+      "w": 328,
+      "h": 332,
+      "anchorX": 175,
+      "footY": 323
     },
     "windup": {
-      "w": 383,
-      "h": 382,
-      "anchorX": 177,
-      "footY": 373
+      "w": 341,
+      "h": 373,
+      "anchorX": 188,
+      "footY": 364
     },
     "attack": {
-      "w": 419,
-      "h": 372,
-      "anchorX": 180,
-      "footY": 363
+      "w": 387,
+      "h": 332,
+      "anchorX": 195,
+      "footY": 323
     },
     "hurt": {
-      "w": 347,
-      "h": 371,
-      "anchorX": 183,
-      "footY": 362
+      "w": 345,
+      "h": 358,
+      "anchorX": 206,
+      "footY": 349
     }
   },
   "steam_great_knight": {
@@ -3875,54 +3875,54 @@
   },
   "diffusion_druid": {
     "stand": {
-      "w": 277,
-      "h": 346,
-      "anchorX": 127,
-      "footY": 337
+      "w": 273,
+      "h": 328,
+      "anchorX": 126,
+      "footY": 319
     },
     "windup": {
-      "w": 327,
-      "h": 368,
-      "anchorX": 155,
-      "footY": 359
+      "w": 296,
+      "h": 324,
+      "anchorX": 156,
+      "footY": 315
     },
     "attack": {
-      "w": 384,
-      "h": 312,
-      "anchorX": 153,
-      "footY": 303
+      "w": 325,
+      "h": 325,
+      "anchorX": 136,
+      "footY": 316
     },
     "hurt": {
-      "w": 275,
-      "h": 312,
-      "anchorX": 138,
-      "footY": 303
+      "w": 289,
+      "h": 324,
+      "anchorX": 162,
+      "footY": 315
     }
   },
   "alchemy_summoner": {
     "stand": {
-      "w": 289,
-      "h": 346,
-      "anchorX": 141,
-      "footY": 337
+      "w": 312,
+      "h": 374,
+      "anchorX": 143,
+      "footY": 365
     },
     "windup": {
-      "w": 322,
-      "h": 346,
-      "anchorX": 164,
-      "footY": 337
+      "w": 346,
+      "h": 374,
+      "anchorX": 170,
+      "footY": 365
     },
     "attack": {
-      "w": 391,
-      "h": 328,
-      "anchorX": 145,
-      "footY": 319
+      "w": 422,
+      "h": 354,
+      "anchorX": 153,
+      "footY": 345
     },
     "hurt": {
-      "w": 304,
-      "h": 327,
-      "anchorX": 140,
-      "footY": 318
+      "w": 328,
+      "h": 353,
+      "anchorX": 141,
+      "footY": 344
     }
   },
   "jade_wyvern_lord": {
@@ -3979,54 +3979,54 @@
   },
   "neon_swordmaster": {
     "stand": {
-      "w": 244,
-      "h": 346,
-      "anchorX": 125,
-      "footY": 337
+      "w": 323,
+      "h": 342,
+      "anchorX": 140,
+      "footY": 333
     },
     "windup": {
-      "w": 319,
-      "h": 306,
-      "anchorX": 154,
-      "footY": 297
+      "w": 315,
+      "h": 326,
+      "anchorX": 169,
+      "footY": 317
     },
     "attack": {
-      "w": 359,
-      "h": 290,
-      "anchorX": 156,
-      "footY": 281
+      "w": 283,
+      "h": 338,
+      "anchorX": 125,
+      "footY": 329
     },
     "hurt": {
-      "w": 302,
-      "h": 295,
-      "anchorX": 155,
-      "footY": 286
+      "w": 256,
+      "h": 341,
+      "anchorX": 144,
+      "footY": 332
     }
   },
   "montage_assassin": {
     "stand": {
-      "w": 307,
-      "h": 344,
-      "anchorX": 151,
-      "footY": 335
+      "w": 293,
+      "h": 328,
+      "anchorX": 140,
+      "footY": 319
     },
     "windup": {
-      "w": 330,
-      "h": 279,
-      "anchorX": 182,
-      "footY": 270
+      "w": 315,
+      "h": 266,
+      "anchorX": 158,
+      "footY": 257
     },
     "attack": {
-      "w": 383,
-      "h": 316,
-      "anchorX": 181,
-      "footY": 307
+      "w": 365,
+      "h": 301,
+      "anchorX": 186,
+      "footY": 292
     },
     "hurt": {
-      "w": 262,
-      "h": 336,
-      "anchorX": 157,
-      "footY": 327
+      "w": 250,
+      "h": 320,
+      "anchorX": 127,
+      "footY": 311
     }
   },
   "crystal_architect_bishop": {
@@ -4083,28 +4083,28 @@
   },
   "prism_sniper": {
     "stand": {
-      "w": 272,
-      "h": 346,
-      "anchorX": 123,
-      "footY": 337
+      "w": 297,
+      "h": 376,
+      "anchorX": 125,
+      "footY": 367
     },
     "windup": {
-      "w": 324,
-      "h": 369,
-      "anchorX": 132,
-      "footY": 360
+      "w": 289,
+      "h": 358,
+      "anchorX": 146,
+      "footY": 349
     },
     "attack": {
-      "w": 352,
-      "h": 344,
-      "anchorX": 144,
-      "footY": 335
+      "w": 344,
+      "h": 390,
+      "anchorX": 159,
+      "footY": 381
     },
     "hurt": {
-      "w": 293,
-      "h": 328,
-      "anchorX": 139,
-      "footY": 319
+      "w": 289,
+      "h": 371,
+      "anchorX": 148,
+      "footY": 362
     }
   },
   "blackforest_ranger": {
@@ -4187,9 +4187,9 @@
   },
   "eclipse_empress": {
     "stand": {
-      "w": 284,
+      "w": 263,
       "h": 352,
-      "anchorX": 136,
+      "anchorX": 130,
       "footY": 343
     },
     "windup": {
@@ -4339,6 +4339,84 @@
       "h": 336,
       "anchorX": 106,
       "footY": 327
+    }
+  },
+  "porcelain_fan_monk": {
+    "stand": {
+      "w": 216,
+      "h": 336,
+      "anchorX": 108,
+      "footY": 327
+    },
+    "windup": {
+      "w": 278,
+      "h": 343,
+      "anchorX": 164,
+      "footY": 334
+    },
+    "attack": {
+      "w": 328,
+      "h": 324,
+      "anchorX": 142,
+      "footY": 315
+    },
+    "hurt": {
+      "w": 221,
+      "h": 334,
+      "anchorX": 106,
+      "footY": 325
+    }
+  },
+  "generic_cleric": {
+    "stand": {
+      "w": 214,
+      "h": 346,
+      "anchorX": 120,
+      "footY": 337
+    },
+    "windup": {
+      "w": 252,
+      "h": 344,
+      "anchorX": 110,
+      "footY": 335
+    },
+    "attack": {
+      "w": 338,
+      "h": 338,
+      "anchorX": 120,
+      "footY": 329
+    },
+    "hurt": {
+      "w": 250,
+      "h": 338,
+      "anchorX": 121,
+      "footY": 329
+    }
+  },
+  "dark_mage": {
+    "stand": {
+      "w": 225,
+      "h": 336,
+      "anchorX": 110,
+      "footY": 327
+    },
+    "windup": {
+      "w": 281,
+      "h": 328,
+      "anchorX": 139,
+      "footY": 312
+    },
+    "attack": {
+      "w": 325,
+      "h": 334,
+      "anchorX": 137,
+      "footY": 325
+    },
+    "hurt": {
+      "w": 246,
+      "h": 332,
+      "anchorX": 131,
+      "footY": 323
     }
   }
 }
