@@ -14624,5 +14624,21 @@
   "侦察完成": "Scout Complete",
   "发现异形 ×{n}": "Hollowed Spotted ×{n}",
   "战败（": "has fallen (",
-  "1 回合内全灭两名敌方剑士": "Defeat both enemy swordfighters in 1 turn"
+  "1 回合内全灭两名敌方剑士": "Defeat both enemy swordfighters in 1 turn",
+  "清晨刚出炉的传统老窖法棍，表皮硬度堪比精钢骑枪。": "A freshly baked sourdough baguette with a crust as hard as a steel lance.",
+  "1~2格射程的投枪。既能迎风破敌，也能掰开抹上黄油当作早餐。装备时速度+1。": "Range 1-2 javelin. Cuts through wind and foes, or breaks open for buttered breakfast. Spd +1 when equipped.",
+  "为领航副官配发的轻型骑枪。主动攻击造成伤害后，本回合目标下次受到主动攻击时，我方命中+10%。": "A light lance issued to co-pilots. After dealing damage on initiation, allies gain Hit +10% on the next initiated attack against that target this turn.",
+  "自动存档会在章节胜利、圣祠参拜、双王分兵与出击时写入；十个手动档案随时可存。": "Auto-Save records on chapter victory, shrine visits, Route Decree, and sortie; 10 manual slots can be saved anytime.",
+  "导出当前槽": "Export Slot",
+  "已导入单槽档案": "Imported single save slot",
+  "当前槽位为空": "Selected slot is empty",
+  "手动档案 4": "Save Slot 4",
+  "手动档案 5": "Save Slot 5",
+  "手动档案 6": "Save Slot 6",
+  "手动档案 7": "Save Slot 7",
+  "手动档案 8": "Save Slot 8",
+  "手动档案 9": "Save Slot 9",
+  "手动档案 10": "Save Slot 10",
+  "已导出档案": "Exported slot",
+  "已导入单槽档案（仅本次会话）": "Imported single save slot (session only)"
 }
