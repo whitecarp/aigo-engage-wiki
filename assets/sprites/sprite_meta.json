@@ -4418,5 +4418,135 @@
       "anchorX": 131,
       "footY": 323
     }
+  },
+  "boss_yeduoma": {
+    "stand": {
+      "w": 243,
+      "h": 352,
+      "anchorX": 117,
+      "footY": 343
+    },
+    "windup": {
+      "w": 274,
+      "h": 358,
+      "anchorX": 118,
+      "footY": 349
+    },
+    "attack": {
+      "w": 469,
+      "h": 373,
+      "anchorX": 161,
+      "footY": 364
+    },
+    "hurt": {
+      "w": 350,
+      "h": 361,
+      "anchorX": 167,
+      "footY": 352
+    }
+  },
+  "pegasus_knight": {
+    "stand": {
+      "w": 382,
+      "h": 380,
+      "anchorX": 195,
+      "footY": 371
+    },
+    "windup": {
+      "w": 332,
+      "h": 366,
+      "anchorX": 189,
+      "footY": 357
+    },
+    "attack": {
+      "w": 435,
+      "h": 368,
+      "anchorX": 222,
+      "footY": 359
+    },
+    "hurt": {
+      "w": 348,
+      "h": 340,
+      "anchorX": 188,
+      "footY": 331
+    }
+  },
+  "mage_knight": {
+    "stand": {
+      "w": 313,
+      "h": 376,
+      "anchorX": 160,
+      "footY": 367
+    },
+    "windup": {
+      "w": 332,
+      "h": 377,
+      "anchorX": 177,
+      "footY": 368
+    },
+    "attack": {
+      "w": 414,
+      "h": 378,
+      "anchorX": 219,
+      "footY": 369
+    },
+    "hurt": {
+      "w": 348,
+      "h": 374,
+      "anchorX": 189,
+      "footY": 365
+    }
+  },
+  "dark_pegasus": {
+    "stand": {
+      "w": 398,
+      "h": 380,
+      "anchorX": 200,
+      "footY": 371
+    },
+    "windup": {
+      "w": 372,
+      "h": 413,
+      "anchorX": 209,
+      "footY": 404
+    },
+    "attack": {
+      "w": 402,
+      "h": 364,
+      "anchorX": 216,
+      "footY": 355
+    },
+    "hurt": {
+      "w": 365,
+      "h": 405,
+      "anchorX": 206,
+      "footY": 396
+    }
+  },
+  "manakete": {
+    "stand": {
+      "w": 213,
+      "h": 342,
+      "anchorX": 110,
+      "footY": 333
+    },
+    "windup": {
+      "w": 310,
+      "h": 337,
+      "anchorX": 163,
+      "footY": 328
+    },
+    "attack": {
+      "w": 355,
+      "h": 337,
+      "anchorX": 150,
+      "footY": 328
+    },
+    "hurt": {
+      "w": 261,
+      "h": 343,
+      "anchorX": 139,
+      "footY": 334
+    }
   }
 }
