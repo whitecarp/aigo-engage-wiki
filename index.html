@@ -2,6 +2,7 @@
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8" />
+  <script>(function(){var g=typeof globalThis==='object'&&globalThis?globalThis:(typeof window==='object'&&window?window:this);if(!g)return;function d(o,k,v){if(!o)return;try{Object.defineProperty(o,k,{value:v,writable:true,configurable:true})}catch(_){try{o[k]=v}catch(__){}}}if(typeof Object.hasOwn!=='function')d(Object,'hasOwn',function(o,k){if(o==null)throw new TypeError('null');return Object.prototype.hasOwnProperty.call(Object(o),k)});function at(n){var l=this.length>>>0,k=Number(n);k=k!==k||k===0?0:(k<0?Math.ceil(k):Math.floor(k));if(k<0)k+=l;return k<0||k>=l?undefined:this[k]}if(typeof Array==='function'&&Array.prototype&&typeof Array.prototype.at!=='function')d(Array.prototype,'at',at);if(typeof String==='function'&&String.prototype&&typeof String.prototype.at!=='function')d(String.prototype,'at',function(n){var s=String(this),l=s.length,k=Number(n);k=k!==k||k===0?0:(k<0?Math.ceil(k):Math.floor(k));if(k<0)k+=l;return k<0||k>=l?undefined:s.charAt(k)});if(typeof Int8Array==='function'&&Int8Array.prototype){var tp=Object.getPrototypeOf(Int8Array.prototype);if(tp&&typeof tp.at!=='function')d(tp,'at',at)}if(typeof Array==='function'&&Array.prototype){if(typeof Array.prototype.findLast!=='function')d(Array.prototype,'findLast',function(f,t){if(typeof f!=='function')throw new TypeError('cb');var o=Object(this);for(var i=(o.length>>>0)-1;i>=0;i--)if(f.call(t,o[i],i,o))return o[i]});if(typeof Array.prototype.findLastIndex!=='function')d(Array.prototype,'findLastIndex',function(f,t){if(typeof f!=='function')throw new TypeError('cb');var o=Object(this);for(var i=(o.length>>>0)-1;i>=0;i--)if(f.call(t,o[i],i,o))return i;return -1});if(typeof Array.prototype.toReversed!=='function')d(Array.prototype,'toReversed',function(){return Array.prototype.slice.call(this).reverse()});if(typeof Array.prototype.toSorted!=='function')d(Array.prototype,'toSorted',function(c){var a=Array.prototype.slice.call(this);return c===undefined?a.sort():a.sort(c)});if(typeof Array.prototype.toSpliced!=='function')d(Array.prototype,'toSpliced',function(){var a=Array.prototype.slice.call(this);Array.prototype.splice.apply(a,arguments);return a})}if(typeof String==='function'&&String.prototype&&typeof String.prototype.replaceAll!=='function')d(String.prototype,'replaceAll',function(s,r){var x=String(this);if(s!=null&&typeof s==='object'&&s instanceof RegExp){if(!s.global)throw new TypeError('non-global');return x.replace(s,r)}var n=String(s);if(typeof r==='function'){if(n===''){var o='';for(var j=0;j<x.length;j++)o+=r('',j,x)+x.charAt(j);return o+r('',x.length,x)}var ps=x.split(n),z=ps[0],q=ps[0].length;for(var p=1;p<ps.length;p++){z+=r(n,q,x)+ps[p];q+=n.length+ps[p].length}return z}return x.split(n).join(String(r))});function rc(){while(this.firstChild)this.removeChild(this.firstChild);if(arguments.length&&typeof document==='object'&&document&&document.createDocumentFragment){var fr=document.createDocumentFragment();for(var i=0;i<arguments.length;i++){var n=arguments[i];fr.appendChild(typeof n==='string'?document.createTextNode(n):n)}this.appendChild(fr)}}if(typeof Element==='function'&&Element.prototype&&typeof Element.prototype.replaceChildren!=='function')d(Element.prototype,'replaceChildren',rc);if(typeof DocumentFragment==='function'&&DocumentFragment.prototype&&typeof DocumentFragment.prototype.replaceChildren!=='function')d(DocumentFragment.prototype,'replaceChildren',rc);if(typeof g.structuredClone!=='function'){var cv=function(v,m){if(v===null||typeof v!=='object')return v;if(m&&m.has(v))return m.get(v);if(typeof Date==='function'&&v instanceof Date)return new Date(v.getTime());if(typeof RegExp==='function'&&v instanceof RegExp)return new RegExp(v.source,v.flags);if(typeof ArrayBuffer==='function'&&v instanceof ArrayBuffer)return v.slice(0);if(typeof ArrayBuffer==='function'&&ArrayBuffer.isView&&ArrayBuffer.isView(v)){var b=v.buffer.slice(v.byteOffset,v.byteOffset+v.byteLength);return typeof DataView==='function'&&v instanceof DataView?new DataView(b):new v.constructor(b)}if(Array.isArray(v)){var a=new Array(v.length);if(m)m.set(v,a);for(var i=0;i<v.length;i++)if(Object.prototype.hasOwnProperty.call(v,i))a[i]=cv(v[i],m);return a}if(typeof Map==='function'&&v instanceof Map){var mp=new Map();if(m)m.set(v,mp);v.forEach(function(mv,mk){mp.set(cv(mk,m),cv(mv,m))});return mp}if(typeof Set==='function'&&v instanceof Set){var st=new Set();if(m)m.set(v,st);v.forEach(function(sv){st.add(cv(sv,m))});return st}var o=Object.getPrototypeOf(v)===null?Object.create(null):{};if(m)m.set(v,o);var ks=Object.keys(v);for(var k=0;k<ks.length;k++){var key=ks[k],val=cv(v[key],m);if(key==='__proto__')Object.defineProperty(o,key,{value:val,writable:true,enumerable:true,configurable:true});else o[key]=val}return o};var sc=function(v){return cv(v,typeof WeakMap==='function'?new WeakMap():null)};d(g,'structuredClone',sc);if(typeof window==='object'&&window&&window!==g&&typeof window.structuredClone!=='function')d(window,'structuredClone',sc)}})();</script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="theme-color" content="#070c18" />
   <meta name="robots" content="noindex, nofollow" />
@@ -18,7 +19,7 @@
   <link rel="preload" href="./assets/fonts/fe-digits.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="./assets/fonts/fe-wenkai.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="./assets/ui/title_keyart.jpg" as="image" />
-  <link rel="stylesheet" href="./styles.css?v=fe118" />
+  <link rel="stylesheet" href="./styles.css?v=fe119" />
 </head>
 <body class="spoiler-guarded">
   <svg xmlns="http://www.w3.org/2000/svg" class="wk-sprite" aria-hidden="true" focusable="false">
@@ -129,8 +130,7 @@
         <button type="button" class="wk-guard-mini is-guarded" data-spoiler-toggle aria-pressed="true" title="切换防剧透">
           <span class="wk-guard-lamp" aria-hidden="true"></span><b data-spoiler-label>防剧透：开启</b>
         </button>
-        <a class="wk-home" href="../../" title="返回游戏"><span>返回游戏</span></a>
-      </div>
+        </div>
       <nav class="wk-tabs" id="wk-tabs" role="tablist" aria-label="百科栏目">
         <button type="button" class="wk-tab is-active" role="tab" data-tab="recruits" aria-selected="true"><em>01</em><span>路线与招募</span><small>ROUTE &amp; RECRUITS</small></button>
         <button type="button" class="wk-tab" role="tab" data-tab="chapters" aria-selected="false"><em>02</em><span>章节攻略</span><small>CHAPTER BRIEFINGS</small></button>
@@ -162,6 +162,6 @@
   </div>
 
   <noscript><p class="wk-noscript">本百科需要启用 JavaScript 才能读取游戏数据。</p></noscript>
-  <script type="module" src="./app.js?v=fe118"></script>
+  <script type="module" src="./app.js?v=fe119"></script>
 </body>
 </html>

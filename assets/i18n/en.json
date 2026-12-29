@@ -15437,5 +15437,12 @@
   "叶多玛": "Yedoma",
   "第 12 章双王初会最多出击 12 人，后续决战开放 16 人。": "Ch. 12 Twin-Lords Reunion deploys up to 12 units, expanding to 16 in later decisive battles.",
   "火焰魔导书命中 -30，弓命中 -25，树林回避 +10。": "Fire tomes Hit -30, Bows Hit -25, Forest tiles Avo +10.",
-  "非飞行、非魔道风格单位命中 -20、回避 -10，冰风魔导书及冰龙石威力 +2。": "Non-Flying, non-Mystical units Hit -20, Avo -10; Ice/Wind tomes and Ice Dragonstones Mt +2."
+  "非飞行、非魔道风格单位命中 -20、回避 -10，冰风魔导书及冰龙石威力 +2。": "Non-Flying, non-Mystical units Hit -20, Avo -10; Ice/Wind tomes and Ice Dragonstones Mt +2.",
+  "进入/解除结合状态": "Enter / End Engage",
+  "令持有圣戒的指定我军单位立即强制进入或解除结合状态。": "Forces selected ring-bearing player units into or out of Engaged state immediately.",
+  "进入/解除指定状态": "Apply / Clear Status",
+  "令指定范围的单位进入沉默/混乱/睡眠/破防等状态，或解除对应异常状态。": "Applies Silence, Berserk, Sleep, or Break to target units, or clears the selected status.",
+  "进入结合": "Enter Engage",
+  "进入状态": "Apply Status",
+  "解除状态": "Clear Status"
 }
