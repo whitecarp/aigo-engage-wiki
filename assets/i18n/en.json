@@ -15502,5 +15502,21 @@
   "删除档案 TURN 失败：浏览器存储写入受阻": "Could not delete file TURN: browser storage blocked",
   "已导出档案 TURN": "Exported file TURN",
   "已删除工坊档案 WTURN": "Deleted workshop file WTURN",
-  "回合存档 · 第 {n} 回合": "Turn Save · Turn {n}"
+  "回合存档 · 第 {n} 回合": "Turn Save · Turn {n}",
+  "桥前 (4,7) 的【黛薇娘】可由基米妮娘、格洛克娘或欧潘蔻娘「说得」；北岸 (4,2) 的【欧潘蔻娘】可由基米妮娘、珂瑟娘或拉玛娘「说得」；注意 T4 西北山贼与北方盗贼（普通/困难 T6、超难 T5）对村庄与宝箱的威胁！": "Devina at the bridgehead (4,7) can be recruited via Talk by Gemina, Grokka, or Panco; Panco on the north bank (4,2) can be recruited via Talk by Gemina, Corsa, or Ramia. Watch out for the T4 northwest brigand and the northern thief (T6 Normal/Hard, T5 Maddening) threatening the village and chest!",
+  "10 回合起（超难第 8 回合起）西南方向会出现持续追击骑兵压上，击败守将后须由 基米妮娘 亲自压制王座 (16,4) 过关。": "From Turn 10 onward (Turn 8 on Maddening), relentless pursuing cavalry arrive from the southwest; after defeating the commander, Gemina must personally Seize the throne (16,4) to clear the chapter.",
+  "攻城战 ③ · 宝箱与王座压制": "Siege III · Chest & Throne Seize",
+  "要塞东南角宝箱 (16,6) 藏有一枚【大师勋章】；击败守将后由 基米妮娘 踏上 (16,4) 王座「压制」过关，可从容收齐宝箱。": "The southeast keep chest (16,6) holds a Sovereign Crest; after defeating the commander, Gemina clears the stage by stepping onto the throne (16,4) and choosing Seize, so you can claim every chest cleanly.",
+  "第 26 回合起（超难第 24 回合起将先行来袭一波）大圣堂两侧将持续增援唤雷术士且中路敌军全军压上，务必合理规划推进节奏。": "From Turn 26 onward (with an early wave on Turn 24 in Maddening), thunder mages continually reinforce both flanks of the grand cathedral as the center army advances—pace your push carefully.",
+  "我方正面已修成石桥 (7,10)，但对岸重甲与弩炮火力密集；也可分兵北上派飞马放下渡口吊桥，或从南桥正面对抗敌军骑兵！": "A stone bridge (7,10) is already built straight ahead, but heavy armor and ballistae guard the far bank; you can also split north with a pegasus to lower the ferry drawbridge, or clash head-on with enemy cavalry across the south bridge!",
+  "中部渡口 (11,7) 的【苏诺娘】可由基米妮娘、克劳德娘或蜜丝特娘「说得」，身旁还有卡奇诺守卫苦战抵御敌方攻势，说得苏诺后下回合会有天马骑士友军增援。": "Sunoa at the central ferry (11,7) can be recruited via Talk by Gemina, Claudia, or Mistra alongside Karkino guards holding the line; recruiting Sunoa triggers allied pegasus knight reinforcements next turn.",
+  "西北岸高地 (3,7) 的【织谱娘】(Lv.9) 可由基米妮娘、克劳德娘或拉玛娘「说得」参战。": "Zhipia (Lv.9) on the northwest ridge (3,7) can be recruited via Talk by Gemina, Claudia, or Ramia.",
+  "星光渡口正被重围！可经中央石桥推进，或派飞马北上 (8,1) 拉杆放下渡口吊桥侧翼包抄。中部渡口 (11,7) 的【苏诺娘】可由基米妮娘、克劳德娘或蜜丝特娘「说得」并拜访村庄；西北岸高地 (3,7) 的【织谱娘】可由基米妮娘、克劳德娘或拉玛娘「说得」。": "Starlight Ferry is under siege! Advance across the central stone bridge, or send a pegasus north to pull the lever (8,1) and lower the ferry drawbridge for a flank. Recruit Sunoa at the central ferry (11,7) with Gemina, Claudia, or Mistra and visit the village; recruit Zhipia on the northwest ridge (3,7) with Gemina, Claudia, or Ramia.",
+  "湖心 (9,8) 设有可远程支援的魔导炮台；Boss 将于第 12 回合解除待命主动全军总攻，12-14 回合还有高威天马与远程雷术士压境。": "A long-range arcane cannon stands at the lake center (9,8). The boss stops holding position on Turn 12 and orders a full assault, joined on Turns 12-14 by hard-hitting pegasus knights and long-range thunder mages.",
+  "第 2 回合【珂翎娘】将乘风作为我方援军自西南岸 (2,16) 参战（Lv.10，携青凤枪与圣戒）；同回合北路海盗船靠岸，第 3 回合南路海盗船靠岸。": "On Turn 2, Keling rides the wind as an allied reinforcement from the southwest shore (2,16) (Lv.10, with the Jade Phoenix Lance and her Ring). The northern pirate ship docks the same turn, and the southern pirate ship docks on Turn 3.",
+  "第 6 回合西岸将杀出审讯团追猎黑骑包抄后路，留一名主力殿后或抢占岸边星脉池清剿追兵吧。": "On Turn 6, Inquisitor pursuit knights charge from the west shore to flank your rear—leave a strong unit behind or claim the coastal Emblem Pool to clear them out.",
+  "港湾栈桥 (9,9) 的歌姬【蜜妮麦娘】可由大肥鱼、芊问娘或格洛克娘「说得」，可用「跳舞」让相邻同伴再行动；拉下码头 (11,9) 跳板即可登船击溃海盗船长 Barnacle！": "Conchia the songstress on the harbor pier (9,9) can be recruited via Talk by Oblivio, Qianwen, or Grokka and can use Dance to refresh an adjacent ally; lower the dock gangway (11,9) to board and defeat Pirate Captain Barnacle!",
+  "南路 · 海盗船靠岸与船坞跳板": "South Route · Pirate Ships & Dock Gangway",
+  "港湾栈桥 (9,9) 的【蜜妮麦娘】可由大肥鱼、芊问娘或格洛克娘「说得」；第 2 回合飞龙【珂翎娘】将直接作为我方援军驰援西南岸 (2,16)；抢占码头 (11,9) 放下跳板即可攻上旗舰！": "Recruit Conchia on the harbor pier (9,9) via Talk with Oblivio, Qianwen, or Grokka; on Turn 2, wyvern rider Keling arrives directly as an allied reinforcement on the southwest shore (2,16). Seize the dock (11,9) to lower the gangway and storm the flagship!",
+  "乘着海风赶上了！大肥鱼，左翼和海面就交给我与青凤灵影来策应吧——！": "Caught the sea breeze just in time! Oblivio, leave the left flank and open water to me and the Jade Phoenix phantom—!"
 }
