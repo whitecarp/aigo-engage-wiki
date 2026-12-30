@@ -15444,5 +15444,18 @@
   "令指定范围的单位进入沉默/混乱/睡眠/破防等状态，或解除对应异常状态。": "Applies Silence, Berserk, Sleep, or Break to target units, or clears the selected status.",
   "进入结合": "Enter Engage",
   "进入状态": "Apply Status",
-  "解除状态": "Clear Status"
+  "解除状态": "Clear Status",
+  "结合期间每回合开始时回复20%生命值。屠龙特攻使武器威力×3，与对空特攻不叠加。": "Restores 20% of max HP at the start of each turn while Engaged. Dragon effectiveness triples weapon might once, even against a flier.",
+  "切换战场背景音乐为指定曲目，并可指定 1~4 级强度（对话/平静/激昂/破界）以及可选的起播秒数与无缝循环区间。": "Switches field BGM to the chosen track with optional intensity (1-4), start time, and seamless loop range.",
+  "起播秒数": "Start (s)",
+  "循环起点 (秒)": "Loop Start (s)",
+  "循环终点 (秒)": "Loop End (s)",
+  "默认续播": "Keep pos",
+  "默认 0": "Default 0",
+  "默认整曲": "Full track",
+  "固定等级": "Fixed Level",
+  "动态等级": "Dynamic Level",
+  "敌军保持章节原设计等级与配置。": "Enemies keep their authored chapter levels and stats.",
+  "按实际出击均等动态升敌军至均等+1（满20转上级，超上级20每级生命+2、全属性+1）。": "Scales enemies evenly up to deployed party avg +1 (promotes at Lv.20; +2 HP and +1 all stats past promoted Lv.20).",
+  "动态": "Dynamic"
 }
