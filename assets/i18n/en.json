@@ -15518,5 +15518,17 @@
   "港湾栈桥 (9,9) 的歌姬【蜜妮麦娘】可由大肥鱼、芊问娘或格洛克娘「说得」，可用「跳舞」让相邻同伴再行动；拉下码头 (11,9) 跳板即可登船击溃海盗船长 Barnacle！": "Conchia the songstress on the harbor pier (9,9) can be recruited via Talk by Oblivio, Qianwen, or Grokka and can use Dance to refresh an adjacent ally; lower the dock gangway (11,9) to board and defeat Pirate Captain Barnacle!",
   "南路 · 海盗船靠岸与船坞跳板": "South Route · Pirate Ships & Dock Gangway",
   "港湾栈桥 (9,9) 的【蜜妮麦娘】可由大肥鱼、芊问娘或格洛克娘「说得」；第 2 回合飞龙【珂翎娘】将直接作为我方援军驰援西南岸 (2,16)；抢占码头 (11,9) 放下跳板即可攻上旗舰！": "Recruit Conchia on the harbor pier (9,9) via Talk with Oblivio, Qianwen, or Grokka; on Turn 2, wyvern rider Keling arrives directly as an allied reinforcement on the southwest shore (2,16). Seize the dock (11,9) to lower the gangway and storm the flagship!",
-  "乘着海风赶上了！大肥鱼，左翼和海面就交给我与青凤灵影来策应吧——！": "Caught the sea breeze just in time! Oblivio, leave the left flank and open water to me and the Jade Phoenix phantom—!"
+  "乘着海风赶上了！大肥鱼，左翼和海面就交给我与青凤灵影来策应吧——！": "Caught the sea breeze just in time! Oblivio, leave the left flank and open water to me and the Jade Phoenix phantom—!",
+  "这不是工坊战局档案备份文件": "This is not a workshop battle save backup file",
+  "已保存（仅本次会话）": "Saved (this session only)",
+  "微光前": "Before Glimmer",
+  "地图数据无效，无法保存": "Invalid map data; cannot save",
+  "战局快照校验失败": "Battle snapshot verification failed",
+  "无效工坊槽位": "Invalid workshop slot",
+  "回合档 · 每回合开始独立记录（不覆盖 AUTO）": "Turn Save · Recorded separately at the start of each turn (never overwrites AUTO)",
+  "专属武器": "Exclusive Weapon",
+  "屏幕边缘滚屏": "Edge-Pan Camera",
+  "简洁模式": "Minimal HUD",
+  "战场界面": "Battle HUD",
+  "简洁模式隐藏平地地形卡、顶栏次要按钮与指令窗底部的「取消」；双击空地或按 G 打开菜单。": "Minimal HUD hides plain-terrain cards, spare top-bar keys and the Cancel key at the bottom of the command menu; double-tap empty ground or press G to open the menu."
 }
